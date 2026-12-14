@@ -1,0 +1,3483 @@
+{
+  "extended_core_upgrade_utilities": {
+    "image": "Extended_Core_Upgrade_Utilities.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 20,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3U16a",
+    "stime": 530414653,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3827
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 235
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1244
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/filledt",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 17096
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/getmajor",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 14864
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/drvinstall",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 37312
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/prtconf",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 26912
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/mkboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 55028
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/edittbl",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 33240
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/fmthard",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 33940
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/format",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 16448
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/hdefix",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 56608
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/gettype",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 12748
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/etc/prtvtoc",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 12900
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/etc/prtconf.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/lib/olboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 8316
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/boot",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/boot/2.0.5lboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 55216
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/boot/3.0lboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 60284
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/usr/bin/dsconfig",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2079
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/usr/lbin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/usr/lbin/vmkfs",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6604
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/usr/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/usr/include/sys/extbus.h",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 0,
+        "size": 4427
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/usr/include/sys/edt.h",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 0,
+        "size": 1822
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/usr/include/sys/boothdr.h",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 0,
+        "size": 6056
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/usr/include/sys/libxedt.h",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 0,
+        "size": 583
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/usr/include/sys/vtoc.h",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 0,
+        "size": 3512
+      },
+      {
+        "type": "d",
+        "path": "/new/ecu/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/ecu/usr/options/ecu.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 39
+      },
+      {
+        "type": "d",
+        "path": "/new/pdi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/pdi/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/pdi/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/pdi/etc/master.d/pdi_",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 101
+      },
+      {
+        "type": "d",
+        "path": "/new/pdi/boot",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/pdi/boot/pdi_.3.0",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 7586
+      },
+      {
+        "type": "f",
+        "path": "/new/pdi/boot/pdi_.2.0.5",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 7357
+      },
+      {
+        "type": "d",
+        "path": "/new/pdi/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/pdi/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/pdi/usr/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/pdi/usr/include/sys/pdi.h",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 0,
+        "size": 5673
+      },
+      {
+        "type": "d",
+        "path": "/new/sa",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/lib/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/lib/scsi/labelfsname",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 601
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/lib/scsi/selectscsi",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2025
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/diskmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/diskmgmt/harddisk",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/diskmgmt/harddisk/format",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 4490
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/diskmgmt/harddisk/format.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/diskmgmt/harddisk/format.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/filemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/filemgmt/backup.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/filemgmt/backup.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2967
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/filemgmt/hsbackup",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 4703
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/filemgmt/hsbackup.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/filemgmt/hsbackup.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 3145
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/filemgmt/hsbackup.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 5883
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/filemgmt/hsrestore",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 7045
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/filemgmt/hsrestore.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/filemgmt/hsrestore.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 3144
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/filemgmt/hsrestore.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1287
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/filemgmt/restore.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/filemgmt/restore.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 5525
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/filemgmt/store.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/filemgmt/store.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 6372
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/tapemgmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/tapemgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 403
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/tapemgmt/rmtape",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 645
+      },
+      {
+        "type": "d",
+        "path": "/new/sa/usr/admin/menu/tapemgmt/rmtape.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/sa/usr/admin/menu/tapemgmt/rmtape.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1369
+      },
+      {
+        "type": "d",
+        "path": "/fixes",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/fixes/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/fixes/usr/lbin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/fixes/usr/lbin/selpattern",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 198
+      },
+      {
+        "type": "f",
+        "path": "/fixes/usr/lbin/selectdevice",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1521
+      },
+      {
+        "type": "d",
+        "path": "/fixes/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/fixes/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/fixes/usr/admin/menu/diskmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/fixes/usr/admin/menu/diskmgmt/harddisk",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/fixes/usr/admin/menu/diskmgmt/harddisk/display",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1379
+      },
+      {
+        "type": "f",
+        "path": "/fixes/usr/admin/menu/diskmgmt/harddisk/rmdisk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 3814
+      },
+      {
+        "type": "d",
+        "path": "/fixes/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/fixes/etc/savecpio",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 4223
+      },
+      {
+        "type": "f",
+        "path": "/fixes/etc/fltboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 17548
+      }
+    ]
+  },
+  "scsi_9_track_tape_utilities": {
+    "image": "SCSI_9-Track_Tape_Utilities.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 500,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3SC9.1",
+    "stime": 578255812,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5881
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2060
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 513
+      },
+      {
+        "type": "f",
+        "path": "/install/Dlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 147
+      },
+      {
+        "type": "f",
+        "path": "/install/postinstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3740
+      },
+      {
+        "type": "f",
+        "path": "/install/preuninstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 822
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/boot",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/st00",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 17472
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/ff",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 35952
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/tar",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 45444
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/st00",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 250
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/compress",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2724
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi/compress.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/compress.d/9track",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 9355
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi/mkdev.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/mkdev.d/9track1",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 211
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/mkdev.d/9track2",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 276
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/backup.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/backup.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 12066
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/restore.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/restore.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 10996
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/store.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/store.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 11885
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/hsbackup.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/hsbackup.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 6349
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/hsrestore.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/hsrestore.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 842
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/softwaremgmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/softwaremgmt/installpkg.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/softwaremgmt/installpkg.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 5671
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/softwaremgmt/removepkg.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/softwaremgmt/removepkg.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 3683
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/tapemgmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/tapemgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 662
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/tapemgmt/compress",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1796
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/tapemgmt/compress.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/tapemgmt/compress.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 736
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/tapemgmt/rmtape.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/tapemgmt/rmtape.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1509
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/scsi/tapecntl.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/tapecntl.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/scsi/scsivolcopy.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/scsivolcopy.d/9track",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/st00_ioctl.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1795
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/st00.name",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/fix",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/fix/finc",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 24480
+      },
+      {
+        "type": "f",
+        "path": "/fix/frec",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 40532
+      },
+      {
+        "type": "d",
+        "path": "/spec",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/admin/menu/filemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/spec/usr/admin/menu/filemgmt/hsrestore",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 10527
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/lib/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/spec/usr/lib/scsi/tapecntl",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 19760
+      },
+      {
+        "type": "f",
+        "path": "/spec/usr/lib/scsi/scsivolcopy",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 59624
+      }
+    ]
+  },
+  "scsi_cartridge_tape_utilities": {
+    "image": "SCSI_Cartridge_Tape_Utilities.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 400,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3ST9",
+    "stime": 535656679,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5446
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1707
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 484
+      },
+      {
+        "type": "f",
+        "path": "/install/postinstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2710
+      },
+      {
+        "type": "f",
+        "path": "/install/preuninstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 688
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/boot",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/st01",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 17228
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/st01",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 249
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/compress",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2304
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi/compress.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/compress.d/qtape",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 7452
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/backup.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/backup.d/qtape",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2944
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/restore.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/restore.d/qtape",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 5621
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/store.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/store.d/qtape",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 6453
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/hsbackup.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/hsbackup.d/qtape",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2853
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/hsrestore.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/hsrestore.d/qtape",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1362
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/tapemgmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/tapemgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 471
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/tapemgmt/compress",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1790
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/tapemgmt/compress.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/tapemgmt/compress.d/qtape",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 592
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/tapemgmt/rmtape.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/tapemgmt/rmtape.d/qtape",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1333
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/tapecntl",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 18052
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/qiccopy",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 41364
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/st01_ioctl.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1735
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/st01.name",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 51
+      },
+      {
+        "type": "d",
+        "path": "/fix",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/fix/finc",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 22828
+      },
+      {
+        "type": "f",
+        "path": "/fix/frec",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 36404
+      },
+      {
+        "type": "f",
+        "path": "/fix/what",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 14664
+      },
+      {
+        "type": "d",
+        "path": "/spec",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/admin/menu/filemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/spec/usr/admin/menu/filemgmt/hsrestore",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 7140
+      }
+    ]
+  },
+  "scsi_disk_controller_utilities": {
+    "image": "SCSI_Disk_Controller_Utilities.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3SC13",
+    "stime": 640977981,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6649
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3490
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 108
+      },
+      {
+        "type": "f",
+        "path": "/install/postinstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 4957
+      },
+      {
+        "type": "f",
+        "path": "/install/preuninstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2098
+      },
+      {
+        "type": "d",
+        "path": "/install.mir",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install.mir/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6153
+      },
+      {
+        "type": "f",
+        "path": "/install.mir/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 777
+      },
+      {
+        "type": "f",
+        "path": "/install.mir/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 869
+      },
+      {
+        "type": "d",
+        "path": "/new.mir",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/boot",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/boot/mirror",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 15279
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/etc/init.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/etc/init.d/mirdisk",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 3,
+        "size": 1126
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/etc/rc2.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/etc/rc2.d/S80restore",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2087
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/etc/master.d/mirror",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 517
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/etc/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/etc/scsi/mirror",
+        "mode": "4555",
+        "uid": 0,
+        "gid": 3,
+        "size": 40168
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/etc/scsi/mirrestore",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 32960
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/etc/scsi/mverify",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 44856
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/etc/scsi/umirror",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 35500
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/etc/scsi/setmirror",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 32956
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/lib/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/lib/scsi/findmir",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 13864
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/lbin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/lbin/findparts",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1200
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/options/mirror.name",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 51
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/admin",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/admin/menu",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/admin/menu/diskmgmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/DESC",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 989
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirsetup",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 9679
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/rootsetup",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 15235
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/rootremove",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4425
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirremove",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 6923
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirror",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 23418
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirror.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirror.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirpartition.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirpartition.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirdisp",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2838
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirrestore",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4411
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/unmirror",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 10718
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirverify",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4292
+      },
+      {
+        "type": "f",
+        "path": "/new.mir/usr/admin/menu/diskmgmt/mirrormgmt/mirpartition",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 10874
+      },
+      {
+        "type": "d",
+        "path": "/cond.mir",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/cond.mir/mirlist",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 716
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/boot",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/sd01",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 30751
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/sd01",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1167
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi/mkdev.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/mkdev.d/disk1",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 853
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/sd01.1",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 312
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/sd01.2",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 280
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/filemgmt/hsbackup.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/filemgmt/hsbackup.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 8142
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/sd01.name",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 52
+      },
+      {
+        "type": "d",
+        "path": "/fix",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/fix/mountall",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2184
+      },
+      {
+        "type": "d",
+        "path": "/spec",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/spec/usr/lib/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/spec/usr/lib/scsi/scsivolcopy",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 59764
+      }
+    ]
+  },
+  "scsi_host_adapter_utilities_1_0": {
+    "image": "SCSI_Host_Adapter_Utilities_1.0.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3HA8",
+    "stime": 548446676,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6381
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1482
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 385
+      },
+      {
+        "type": "f",
+        "path": "/install/postinstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1791
+      },
+      {
+        "type": "f",
+        "path": "/install/preuninstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 651
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/boot",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/scsi",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 39879
+      },
+      {
+        "type": "d",
+        "path": "/new/dev",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/dev/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/dev/mt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/dev/rmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/mkdev",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 34772
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/edittbl",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 28844
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/rc.scsi",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 2604
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/scsi",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 518
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/prtconf.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/prtconf.d/scsi",
+        "mode": "4555",
+        "uid": 0,
+        "gid": 0,
+        "size": 16164
+      },
+      {
+        "type": "d",
+        "path": "/new/dgn",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/dgn/SCSI",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 5960
+      },
+      {
+        "type": "f",
+        "path": "/new/dgn/X.SCSI",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 63488
+      },
+      {
+        "type": "d",
+        "path": "/new/edt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/edt/SCSI",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/edt/SCSI/edtgen",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 6204
+      },
+      {
+        "type": "d",
+        "path": "/new/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/lib/pump",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/pump/scsi",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 12520
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/format",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 52152
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/hdefix",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 72256
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/tc.index",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 64
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/sd00.0",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 312
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/scsi.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 9903
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/scsi_edt.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1929
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/sdi.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 5270
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/scsi.name",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/cond",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/cond/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/cond/etc/volcopy",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 41360
+      },
+      {
+        "type": "d",
+        "path": "/cond/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/cond/bin/cpio",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 67172
+      }
+    ]
+  },
+  "scsi_host_adapter_utilities_3_1": {
+    "image": "SCSI_Host_Adapter_Utilities_3.1.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3SC13",
+    "stime": 645809982,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8677
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1827
+      },
+      {
+        "type": "f",
+        "path": "/install/postinstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2542
+      },
+      {
+        "type": "f",
+        "path": "/install/preuninstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 889
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 781
+      },
+      {
+        "type": "f",
+        "path": "/install/Plist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 127
+      },
+      {
+        "type": "f",
+        "path": "/install/unpack",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 15996
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/boot",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/scsi",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 34819
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/sh00",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 844
+      },
+      {
+        "type": "d",
+        "path": "/new/dev",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/dev/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/dev/mt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/dev/rmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/mkdev",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 28926
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/tc.index",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 379
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/scsi/mkdev.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/mkdev.d/disk1",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 853
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/mkdev.d/qtape1",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 195
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/mkdev.d/9track1",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 211
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/mkdev.d/host1",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 136
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/edittbl",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 20886
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/rc.scsi",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 2821
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/scsi/haversion",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 13840
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/scsi",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 570
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/sh00",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 205
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/prtconf.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/prtconf.d/scsi",
+        "mode": "4555",
+        "uid": 0,
+        "gid": 0,
+        "size": 18120
+      },
+      {
+        "type": "d",
+        "path": "/new/dgn",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/dgn/SCSI",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 6196
+      },
+      {
+        "type": "f",
+        "path": "/new/dgn/X.SCSI",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 102016
+      },
+      {
+        "type": "d",
+        "path": "/new/edt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/edt/SCSI",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/lib/pump",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/pump/scsi1",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 12904
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/pump/scsi2",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 24084
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/format",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 34012
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/hdefix",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 53612
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/sd00.0",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 312
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/scsi/format.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/format.d/DISK",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 45662
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/scsi.322",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 252
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/scsi.327",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 252
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/scsi/scsi.608",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 252
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/scsi.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 9903
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/scsi_edt.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 2382
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/sdi.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 5732
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/scsi.name",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/cond",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/cond/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/cond/etc/volcopy",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 35896
+      },
+      {
+        "type": "d",
+        "path": "/cond/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/cond/bin/cpio",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 56824
+      },
+      {
+        "type": "d",
+        "path": "/cond/edt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/cond/edt/SCSI",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/cond/edt/SCSI/edtgen",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 8676
+      },
+      {
+        "type": "d",
+        "path": "/shared",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/shared/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/shared/etc/scsi",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/shared/etc/scsi/sdevlock",
+        "mode": "4555",
+        "uid": 0,
+        "gid": 0,
+        "size": 31060
+      },
+      {
+        "type": "f",
+        "path": "/shared/etc/scsi/sbusclr",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 14664
+      },
+      {
+        "type": "d",
+        "path": "/shared/etc/init.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/shared/etc/init.d/lock",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 3,
+        "size": 1316
+      },
+      {
+        "type": "f",
+        "path": "/shared/etc/init.d/unlock",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 3,
+        "size": 718
+      },
+      {
+        "type": "d",
+        "path": "/shared/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/shared/usr/admin",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/shared/usr/admin/menu",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/shared/usr/admin/menu/diskmgmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 943
+      },
+      {
+        "type": "f",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/lockdisp",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1951
+      },
+      {
+        "type": "f",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/lock",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 7107
+      },
+      {
+        "type": "d",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/lock.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/lock.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/unlock",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 6190
+      },
+      {
+        "type": "d",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/unlock.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/unlock.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/reset",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 5460
+      },
+      {
+        "type": "d",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/reset.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/shared/usr/admin/menu/diskmgmt/sharedmgmt/reset.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      }
+    ]
+  }
+}

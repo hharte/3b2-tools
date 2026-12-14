@@ -1,0 +1,2889 @@
+{
+  "networking_support_utilities_1_1": {
+    "image": "Networking_Support_Utilities_1-1.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 14,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "nsunsu",
+    "stime": 539386291,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4419
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 464
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1828
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 897
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 426
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/boot",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/log.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 5275
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/clone.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 1556
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/timod.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 3266
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/tirdwr.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 3250
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/clone",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 189
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/log",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 284
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/timod",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 228
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/tirdwr",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 239
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/adm",
+        "mode": "0755",
+        "uid": 4,
+        "gid": 4
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/adm/streams",
+        "mode": "0775",
+        "uid": 4,
+        "gid": 4
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/nlsadmin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 4,
+        "size": 50890
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/strace",
+        "mode": "0100",
+        "uid": 0,
+        "gid": 3,
+        "size": 5934
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/strerr",
+        "mode": "0100",
+        "uid": 0,
+        "gid": 3,
+        "size": 6368
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/strclean",
+        "mode": "0100",
+        "uid": 0,
+        "gid": 3,
+        "size": 4178
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include/sys",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/lihdr.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 5402
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/tiuser.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 6692
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/tihdr.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 11747
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/strlog.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1305
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/log.h",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1687
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/listen.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2146
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/tiuser.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 138
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libnsl_s.a",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 2,
+        "size": 41650
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libnls.a",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 2,
+        "size": 4162
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/net",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/net/nls",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/net/nls/listen",
+        "mode": "0750",
+        "uid": 0,
+        "gid": 3,
+        "size": 38484
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/net/nls/dbfconv",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 16840
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/nsu.name",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 50
+      }
+    ]
+  },
+  "networking_support_utilities_1_2": {
+    "image": "Networking_Support_Utilities_1-2.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 14,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "nsunsu",
+    "stime": 574557229,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4419
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 464
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3197
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1298
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/boot",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/log.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 5275
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/clone.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 1570
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/timod.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 3266
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/tirdwr.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 3090
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/ptm.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 2370
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/pts.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 2054
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/ptem.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 6106
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/ldterm.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 13389
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/clone",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 189
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/log",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 284
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/timod",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 228
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/tirdwr",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 239
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/ptm",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 259
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/pts",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 209
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/ptem",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 243
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/ldterm",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 262
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/adm",
+        "mode": "0755",
+        "uid": 4,
+        "gid": 4
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/adm/streams",
+        "mode": "0775",
+        "uid": 4,
+        "gid": 4
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/nlsadmin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 4,
+        "size": 50890
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/strace",
+        "mode": "0100",
+        "uid": 0,
+        "gid": 3,
+        "size": 5934
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/strerr",
+        "mode": "0100",
+        "uid": 0,
+        "gid": 3,
+        "size": 6368
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/strclean",
+        "mode": "0100",
+        "uid": 0,
+        "gid": 3,
+        "size": 4178
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include/sys",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/lihdr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5402
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/tiuser.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 6692
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/tihdr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 11747
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/strlog.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1305
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/log.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1687
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/ldterm.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3050
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/ptem.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1318
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/ptms.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1491
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/listen.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2146
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/tiuser.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 138
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libnsl_s.a",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 2,
+        "size": 41666
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libnls.a",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 2,
+        "size": 4162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libpt.a",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 2,
+        "size": 1320
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/pt_chmod",
+        "mode": "4111",
+        "uid": 0,
+        "gid": 2,
+        "size": 19243
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/net",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/net/nls",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/net/nls/listen",
+        "mode": "0750",
+        "uid": 0,
+        "gid": 3,
+        "size": 38448
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/net/nls/dbfconv",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 16840
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/nsu.name",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 50
+      }
+    ]
+  },
+  "networking_support_utilities_3_2_2": {
+    "image": "Networking_Support_Utilities_3-2-2.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 15,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      32,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "nsu",
+    "stime": 791338782,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/lost+found",
+        "mode": "0777",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4684
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 464
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3197
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1298
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/boot",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/log.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 5275
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/clone.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 1570
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/timod.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 3266
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/tirdwr.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 3090
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/ptm.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 2690
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/pts.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 2054
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/ptem.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 6028
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/ldterm.o",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 13389
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/clone",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 189
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/log",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 284
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/timod",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 228
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/tirdwr",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 239
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/ptm",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 259
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/pts",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 209
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/ptem",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 243
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/ldterm",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 262
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/adm",
+        "mode": "0755",
+        "uid": 4,
+        "gid": 4
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/adm/streams",
+        "mode": "0775",
+        "uid": 4,
+        "gid": 4
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/nlsadmin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 4,
+        "size": 50890
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/strace",
+        "mode": "0100",
+        "uid": 0,
+        "gid": 3,
+        "size": 5934
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/strerr",
+        "mode": "0100",
+        "uid": 0,
+        "gid": 3,
+        "size": 6368
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/strclean",
+        "mode": "0100",
+        "uid": 0,
+        "gid": 3,
+        "size": 4178
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include/sys",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/lihdr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5402
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/tiuser.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 6692
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/tihdr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 11747
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/strlog.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1305
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/log.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1687
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/ldterm.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3050
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/ptem.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1318
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sys/ptms.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1491
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/listen.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2146
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/tiuser.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 138
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libnsl_s.a",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 2,
+        "size": 41666
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libnls.a",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 2,
+        "size": 4162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libpt.a",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 2,
+        "size": 1320
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/pt_chmod",
+        "mode": "4111",
+        "uid": 0,
+        "gid": 2,
+        "size": 19243
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/net",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/net/nls",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/net/nls/listen",
+        "mode": "0750",
+        "uid": 0,
+        "gid": 3,
+        "size": 71692
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/net/nls/dbfconv",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 16840
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/nsu.name",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 54
+      }
+    ]
+  },
+  "remote_file_sharing_utilities_1_1_1": {
+    "image": "Remote_File_Sharing_Utilities_1-1_1.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 40,
+    "fsize": 1420,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "rfs2",
+    "stime": 539456395,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6336
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 478
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2406
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/rfs.name",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lbin",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lbin/rfsrunning",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 1496
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 717
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 630
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 928
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/advauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 11376
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/advnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 7979
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/lsadv",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 3254
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/lsinuse",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 1007
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/unadvauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 4781
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/unadvnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 5666
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 1017
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/mntauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 9429
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/mntnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 8212
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/lsavail",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 1793
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/lsmount",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 2943
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/unmntauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 4818
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/unmntnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 4679
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 426
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/isrfson",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 382
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/setauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 2803
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/startrfs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 5186
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/stoprfs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 2191
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/setuprfs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 36511
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 588
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/addmember",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 5022
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/delmember",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 7304
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/idmapping",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 8596
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/lsmember",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 3172
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/showconfg",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 3359
+      }
+    ]
+  },
+  "remote_file_sharing_utilities_1_1_2": {
+    "image": "Remote_File_Sharing_Utilities_1-1_2.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 40,
+    "fsize": 1420,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "rfs2",
+    "stime": 539456395,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6336
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 478
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2406
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/rfs.name",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lbin",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lbin/rfsrunning",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 1496
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 717
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 630
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 928
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/advauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 11376
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/advnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 7979
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/lsadv",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 3254
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/lsinuse",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 1007
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/unadvauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 4781
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/unadvnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 5666
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 1017
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/mntauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 9429
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/mntnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 8212
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/lsavail",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 1793
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/lsmount",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 2943
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/unmntauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 4818
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/unmntnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 4679
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 426
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/isrfson",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 382
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/setauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 2803
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/startrfs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 5186
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/stoprfs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 2191
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/setuprfs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 36511
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 588
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/addmember",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 5022
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/delmember",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 7304
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/idmapping",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 8596
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/lsmember",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 3172
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/showconfg",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 3359
+      }
+    ]
+  },
+  "remote_file_sharing_utilities_1_2_1": {
+    "image": "Remote_File_Sharing_Utilities_1-2_1.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 27,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "rfs",
+    "stime": 573419437,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2465
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 478
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6337
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 815
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/boot",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/du.o",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 134125
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/dufst.o",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 5975
+      },
+      {
+        "type": "f",
+        "path": "/new/boot/sp.o",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1734
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/rmount",
+        "mode": "0544",
+        "uid": 0,
+        "gid": 3,
+        "size": 48
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/rmountall",
+        "mode": "0544",
+        "uid": 0,
+        "gid": 3,
+        "size": 1022
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/rumountall",
+        "mode": "0544",
+        "uid": 0,
+        "gid": 3,
+        "size": 1056
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/du",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1156
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/dufst",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 294
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/sp",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 217
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/init.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/init.d/adv",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 477
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/init.d/rfs",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2497
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/init.d/fumounts",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 153
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/init.d/rumounts",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 987
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/adv",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 59092
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/rmntstat",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 19582
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/rfpasswd",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 35878
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/rfstart",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 35620
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/rfstop",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5452
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/fumount",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 21692
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/fusage",
+        "mode": "2555",
+        "uid": 2,
+        "gid": 3,
+        "size": 11020
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/idload",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 19292
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/dname",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 7210
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/rfadmin",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 41656
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/nsquery",
+        "mode": "4555",
+        "uid": 0,
+        "gid": 0,
+        "size": 31212
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/unadv",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 32174
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/nserve",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/nserve/rfuadmin",
+        "mode": "0554",
+        "uid": 2,
+        "gid": 2,
+        "size": 2873
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/nserve/rfudaemon",
+        "mode": "0550",
+        "uid": 2,
+        "gid": 2,
+        "size": 3332
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/nserve/nserve",
+        "mode": "0550",
+        "uid": 2,
+        "gid": 2,
+        "size": 86298
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/nserve/auth.info",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/net",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/net/servers",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/net/servers/rfs",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/net/servers/rfs/rfsetup",
+        "mode": "4550",
+        "uid": 0,
+        "gid": 4,
+        "size": 38108
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/rfs.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      }
+    ]
+  },
+  "remote_file_sharing_utilities_1_2_2": {
+    "image": "Remote_File_Sharing_Utilities_1-2_2.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 40,
+    "fsize": 1420,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "rfs2",
+    "stime": 573419726,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6337
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 478
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2465
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2393
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 815
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/rfs.name",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lbin",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lbin/rfsrunning",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 1496
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 717
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 630
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 928
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/advauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 11447
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/advnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 8083
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/lsadv",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 3254
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/lsinuse",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 1007
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/unadvauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 4783
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/advmgmt/unadvnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 5666
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 1017
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/mntauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 9506
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/mntnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 8316
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/lsavail",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 1793
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/lsmount",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 2949
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/unmntauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 4851
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/resrcmgmt/mountmgmt/unmntnow",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 4679
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 426
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/isrfson",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 382
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/setauto",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 2803
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/startrfs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 5186
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/startstop/stoprfs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 2191
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/setuprfs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 37516
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/DESC",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 588
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/addmember",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 5022
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/delmember",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 7303
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/idmapping",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 8596
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/lsmember",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 3172
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/admin/menu/packagemgmt/rfsmgmt/confgmgmt/showconfg",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 3359
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/nserve",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/nserve/rumount",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 4678
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/nserve/rmount",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 9626
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/nserve/rmnttry",
+        "mode": "0550",
+        "uid": 0,
+        "gid": 3,
+        "size": 6454
+      }
+    ]
+  }
+}

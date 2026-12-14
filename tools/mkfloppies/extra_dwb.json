@@ -1,0 +1,2794 @@
+{
+  "documenters_workbench_1": {
+    "image": "Documenters_Workbench_1.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 17,
+    "fsize": 711,
+    "dinfo": [
+      7,
+      400,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "dwb1",
+    "stime": 509837373,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 9809
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 392
+      },
+      {
+        "type": "f",
+        "path": "/install/README",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2484
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8394
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/preinstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1567
+      },
+      {
+        "type": "f",
+        "path": "/install/packagename",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 30
+      },
+      {
+        "type": "d",
+        "path": "/lost+found",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/troff",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 83488
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/grap",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 92508
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/mmt",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2136
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/mvt",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2136
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/pic",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 113892
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/eqn",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 64464
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/tc",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 42920
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/daps",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 55584
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/readme",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/readme/dwb",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2484
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/dwb",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/grap.defines",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 549
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/font",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/font/devaps",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/B.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/B.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/C.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/G.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/H.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/I.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/I.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/R.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/R.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/S.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/S.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/BI.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/CE.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/CI.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/CT.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/CT.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/CW.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/CW.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/CX.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/CX.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/GB.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/GB.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/GI.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/GI.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/GR.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/GR.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/GS.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/GS.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/HB.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/HI.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/HI.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/HK.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/HK.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/HL.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/HM.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/HX.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/HX.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/MB.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/MI.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/MR.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/MX.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/PA.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/PB.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/PI.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/PO.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/PO.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/PX.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/PX.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/S1.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/S1.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/SC.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/SC.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/SM.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/SM.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/TB.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/TX.add",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 545
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/TX.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 621
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/DESC.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5923
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devaps/version",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/pub",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/pub/eqnchar",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3424
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/pub/apseqnchar",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3424
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/pub/cateqnchar",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3465
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dwb.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 52
+      }
+    ]
+  },
+  "documenters_workbench_2": {
+    "image": "Documenters_Workbench_2.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 8,
+    "fsize": 711,
+    "dinfo": [
+      7,
+      400,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "dwb2",
+    "stime": 509837448,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 640
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 392
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8394
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/packagename",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 30
+      },
+      {
+        "type": "d",
+        "path": "/lost+found",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/col",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 15316
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/checkmm",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 51740
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/checkmm1",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 103440
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/macref",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 26672
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/neqn",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 48872
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/nroff",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 78848
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/mm",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3014
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/nterm",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.2631",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1331
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.2631-c",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1349
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.2631-e",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1349
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.300",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1930
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.300-12",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1925
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.300s",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1911
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.300s-12",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1904
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.37",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1518
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.382",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1913
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.4000a",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1957
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.450",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1896
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.450-12",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1923
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.832",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1893
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.8510",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2132
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.lp",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1329
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.tn300",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1316
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.X",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1589
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.300S",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1911
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.300S-12",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1904
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/nterm/tab.4000A",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1957
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/pub",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/pub/terminals",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1515
+      }
+    ]
+  },
+  "documenters_workbench_3": {
+    "image": "Documenters_Workbench_3.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 17,
+    "fsize": 711,
+    "dinfo": [
+      7,
+      400,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "dwb3",
+    "stime": 509837492,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 640
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 392
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8394
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/packagename",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 30
+      },
+      {
+        "type": "d",
+        "path": "/lost+found",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/diffmk",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1363
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/hyphen",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 11996
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/ptx",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 17852
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/subj",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1529
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/ndx",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4764
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/tbl",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 48504
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/eign",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 946
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/macros",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/macros/mmn",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 43384
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/macros/an",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6458
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/macros/mmt",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 43858
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/macros/ptx",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 529
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/macros/strings.mm",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1190
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/macros/vmca",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 8066
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/tmac",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/tmac/tmac.m",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 323
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/tmac/tmac.an",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 252
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/tmac/tmac.v",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 288
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/tmac/tmac.ptx",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 289
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/dwb",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/deroff",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 36624
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/ndexer",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 54080
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/sbj1",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 59304
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/sbj2",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 18500
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/sbj3",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 16296
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/pages",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 15680
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/ndxformat",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 11060
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/sbjprep",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 11752
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/parts",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3811
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/style1",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 79460
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/style2",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 50360
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/style3",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 34388
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/dwb/samples",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/nroff.letter",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1167
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/mm.report",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 819
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/mm.sales",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 470
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/mm.letter",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 731
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/tbl.language",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 397
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/tbl.bridges",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 375
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/tbl.pres",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 472
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/eqn.stats",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1054
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/troff.fonts",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 850
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/troff.sizes",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1330
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/troff.ad",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 468
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/troff.aeneid",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1771
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/dwb/samples/pic.forms",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1057
+      }
+    ]
+  },
+  "documenters_workbench_4": {
+    "image": "Documenters_Workbench_4.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 27,
+    "fsize": 711,
+    "dinfo": [
+      7,
+      400,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "dwb4",
+    "stime": 509837563,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 641
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 392
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8394
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/packagename",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 30
+      },
+      {
+        "type": "d",
+        "path": "/lost+found",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/di10",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 55368
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/font",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/font/devi10",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/B.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 424
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/H.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 426
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/I.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 423
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/R.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 438
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/S.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 675
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/CW.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 475
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/HI.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 417
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/HK.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 425
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/PA.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 427
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/PB.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 427
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/PI.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 426
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/PO.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 475
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/DESC.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3625
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/font/devi10/rasti10",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/B.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 415
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/C.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 406
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/G.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 407
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/H.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 405
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/I.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 416
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/R.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 414
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/S.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 407
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/BI.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 412
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/CE.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 413
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/CI.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 415
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/CT.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 390
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/CW.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 465
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/GB.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 338
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/GI.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 407
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/GR.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 410
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/GS.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 414
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/HB.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 408
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/HI.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 407
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/MB.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 415
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/MI.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 413
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/MR.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 415
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/MX.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 414
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/PA.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 414
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/PB.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 414
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/PI.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 413
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/PO.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 465
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/S1.out",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 311
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/SC.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 414
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/SM.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 425
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/TB.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 409
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/devaps/DESC.out.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6530
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/B.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4378
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/B.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5288
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/B.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6397
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/B.16.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7496
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/B.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2814
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/B.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3585
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/B.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3648
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/BI.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4197
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/BI.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5243
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/BI.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2583
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/BI.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3370
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/CW.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4116
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/CW.11.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4939
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/CW.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5398
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/CW.16.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6854
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/CW.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2571
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/CW.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3179
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/CW.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3619
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/H.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4150
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/H.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4938
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/H.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5784
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/H.16.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6754
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/H.18.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7927
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/H.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2692
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/H.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3412
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/H.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3635
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HB.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4203
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HB.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5895
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HB.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3683
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HI.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4071
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HI.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4928
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HI.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6313
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HI.16.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7011
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HI.18.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 8002
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HI.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2450
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HI.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3176
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HI.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3754
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HK.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4421
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HK.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5344
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HK.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6348
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HK.16.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7183
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HK.18.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 8657
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HK.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2571
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HK.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3335
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/HK.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3941
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/I.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4096
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/I.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4991
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/I.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5891
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/I.16.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6895
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/I.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2711
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/I.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3389
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/I.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3512
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PA.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4189
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PA.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4980
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PA.14.z",
+        "mode": "0644",
+        "uid": 4,
+        "gid": 2,
+        "size": 6227
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PA.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2758
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PA.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3366
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PB.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4368
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PB.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5131
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PB.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6238
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PB.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2774
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PB.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3509
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PI.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4173
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PI.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4950
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PI.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6086
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PI.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2722
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PI.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3380
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PO.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4116
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PO.11.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4939
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PO.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5398
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PO.16.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6854
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PO.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2599
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PO.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3179
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PO.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3619
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PX.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4297
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PX.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5337
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PX.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2571
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/PX.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3412
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/R.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4216
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/R.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5255
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/R.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5743
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/R.16.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 9403
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/R.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2767
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/R.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3478
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/R.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3457
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/RASTERLIST.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 312
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/S.10.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5855
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/S.12.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7107
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/S.14.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 8542
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/S.16.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 10175
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/S.18.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 11667
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/S.24.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 16794
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/S.6.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3569
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/S.8.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4591
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/font/devi10/rasti10/S.9.z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5158
+      }
+    ]
+  }
+}

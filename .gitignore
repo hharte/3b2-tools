@@ -1,0 +1,10 @@
+# Ghidra extension build outputs (rebuilt by Gradle).
+ghidra/*/build/
+ghidra/*/dist/
+ghidra/*/.gradle/
+ghidra/*/data/languages/*.sla
+ghidra/*/data/sys_headers/
+
+# Python cache
+__pycache__/
+*.pyc

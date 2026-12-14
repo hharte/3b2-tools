@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: MIT OR Apache-2.0 -->
+<!-- Copyright 2026 Howard M. Harte -->
+
+<processor_spec>
+  <properties>
+    <property key="useOperandReferenceAnalyzerSwitchTables" value="true"/>
+  </properties>
+
+  <programcounter register="pc"/>
+
+  <default_symbols>
+    <!-- WE 32100 / WE 32200 System Data and Gate Tables (Physical 0x00000000) -->
+    <symbol name="GATE_L1_TABLE"      address="ram:0x00000000" entry="false"/>
+    <symbol name="RESET_PCB_PTR"      address="ram:0x00000080" entry="false"/>
+    <symbol name="INTERRUPT_VECTORS"  address="ram:0x00000084" entry="false"/>
+    <symbol name="UCALLPS_PCB_PTR"    address="ram:0x00000488" entry="false"/>
+
+    <!-- Shared 3B2/400 (Rev 2) & 3B2/700 (Rev 3) System Board MMIO -->
+    <symbol name="SBD_CSR_CSER"       address="ram:0x00044000" entry="false"/>
+    <symbol name="SBD_DMA_PAGE_DUARTA" address="ram:0x00046000" entry="false"/>
+    <symbol name="SBD_DMA_PAGE_DUARTB" address="ram:0x00047000" entry="false"/>
+    <symbol name="SBD_DMAC_AM9517"    address="ram:0x00048000" entry="false"/>
+    <symbol name="SBD_DUART_SCN2681"  address="ram:0x00049000" entry="false"/>
+
+    <!-- 3B2/400 (Rev 2) System Board MMIO -->
+    <symbol name="REV2_MMU_WE32101"   address="ram:0x00040000" entry="false"/>
+    <symbol name="REV2_TOD_MM58174"   address="ram:0x00041000" entry="false"/>
+    <symbol name="REV2_TIMER_8253"    address="ram:0x00042000" entry="false"/>
+    <symbol name="REV2_CLR_PERIODIC"  address="ram:0x00042013" entry="false"/>
+    <symbol name="REV2_NVRAM"         address="ram:0x00043000" entry="false"/>
+    <symbol name="REV2_DMA_PAGE_HD"   address="ram:0x00045000" entry="false"/>
+    <symbol name="REV2_CLR_DUART_DMA" address="ram:0x00049011" entry="false"/>
+    <symbol name="REV2_HDC_UPD7261"   address="ram:0x0004A000" entry="false"/>
+    <symbol name="REV2_MEM_SIZE"      address="ram:0x0004C003" entry="false"/>
+    <symbol name="REV2_FDC_WD2797"    address="ram:0x0004D000" entry="false"/>
+    <symbol name="REV2_DMA_PAGE_FD"   address="ram:0x0004E000" entry="false"/>
+
+    <!-- 3B2/700 (Rev 3) System Board MMIO -->
+    <symbol name="REV3_FLOPPY_CTRL"   address="ram:0x00040003" entry="false"/>
+    <symbol name="REV3_TIMER_82C54"   address="ram:0x00041003" entry="false"/>
+    <symbol name="REV3_NVRAM"         address="ram:0x00042000" entry="false"/>
+    <symbol name="REV3_DMA_PAGE_FD"   address="ram:0x00045002" entry="false"/>
+    <symbol name="REV3_FDC_FD1793"    address="ram:0x0004A000" entry="false"/>
+    <symbol name="REV3_FAULT_REG1"    address="ram:0x0004C000" entry="false"/>
+    <symbol name="REV3_FAULT_REG2"    address="ram:0x0004D000" entry="false"/>
+    <symbol name="REV3_TOD_MM58274"   address="ram:0x0004E000" entry="false"/>
+    <symbol name="REV3_MMU_WE32201"   address="ram:0x0004F000" entry="false"/>
+
+    <!-- CIO / EIO Feature Card Slots and Main Memory -->
+    <symbol name="CIO_SLOT1_BASE"     address="ram:0x00200000" entry="false"/>
+    <symbol name="MAIN_RAM_BASE"      address="ram:0x02000000" entry="false"/>
+  </default_symbols>
+</processor_spec>

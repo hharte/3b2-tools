@@ -1,0 +1,185 @@
+{
+  "ports_driver": {
+    "image": "PORTS_Driver.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3I8",
+    "stime": 771969221,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1651
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 179
+      },
+      {
+        "type": "f",
+        "path": "/install/postinstall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1154
+      },
+      {
+        "type": "d",
+        "path": "/install/drivers",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/drivers/ports.o",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 23570
+      },
+      {
+        "type": "d",
+        "path": "/install/pdrivers",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/pdrivers/ports.o",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 22736
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/ports",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 16668
+      },
+      {
+        "type": "d",
+        "path": "/new/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/etc/master.d/ports",
+        "mode": "0554",
+        "uid": 0,
+        "gid": 0,
+        "size": 427
+      },
+      {
+        "type": "d",
+        "path": "/new/dgn",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/dgn/PORTS",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 5460
+      },
+      {
+        "type": "f",
+        "path": "/new/dgn/X.PORTS",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 47312
+      },
+      {
+        "type": "d",
+        "path": "/new/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/lib/pump",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/pump/ports.hpp",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 21238
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/ports.name",
+        "mode": "0664",
+        "uid": 0,
+        "gid": 1,
+        "size": 34
+      }
+    ]
+  }
+}

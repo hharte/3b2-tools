@@ -1,0 +1,493 @@
+{
+  "basic_programming_language": {
+    "image": "BASIC_Programming_Language.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "basic",
+    "stime": 462556606,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2090
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 440
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 39
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/basic",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 202024
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/basic.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 27
+      }
+    ]
+  },
+  "fortran_programming_language_1": {
+    "image": "Fortran_Programming_Language_1.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "f77.1",
+    "stime": 694840595,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3830
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 484
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/asa",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 12216
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/efl",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 131116
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/f77",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 30224
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/ratfor",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 26208
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/fsplit",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 13320
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/fortran.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 29
+      }
+    ]
+  },
+  "fortran_programming_language_2": {
+    "image": "Fortran_Programming_Language_2.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "f77.2",
+    "stime": 694840498,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3830
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 484
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/f77pass1",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 135836
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/f77pass2",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 65856
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/f77optim",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 55912
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libF77.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 75368
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libI77.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 81898
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/fortran.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 29
+      }
+    ]
+  },
+  "pascal_programming_language": {
+    "image": "Pascal_Programming_Language.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "pascal",
+    "stime": 462574088,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2091
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 441
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 93
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/pc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 30908
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libpc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 66318
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/pc0",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 164060
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/pc1",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 60444
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/pc2",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 55964
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/pascal.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 28
+      }
+    ]
+  }
+}

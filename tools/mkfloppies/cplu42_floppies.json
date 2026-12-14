@@ -1,0 +1,3835 @@
+{
+  "cc1": {
+    "image": "C_Programming_Language_1.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 27,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "cc1",
+    "stime": 549913632,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 9876
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1084
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1276
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist1.1",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2128
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist1.2",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2156
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/has_32b",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3963
+      },
+      {
+        "type": "f",
+        "path": "/install/has_mau",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3947
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/cc",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 30064
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/comp",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 202282
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/cpp",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 36968
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/cc.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 42
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/fp",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fp/comp",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 202492
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/a.out.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5504
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/aouthdr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 784
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/ar.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2029
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/assert.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 442
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/core.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 823
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/ctype.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1318
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/dial.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1898
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/dirent.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 836
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/errno.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 388
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/fatal.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 683
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/fcntl.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 327
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/filehdr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5466
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/ftw.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 587
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/grp.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 425
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/ieeefp.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 9034
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/ldfcn.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2462
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/limits.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2484
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/linenum.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 922
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/macros.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2405
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/malloc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1259
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/math.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2403
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/memory.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 387
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/mnttab.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 513
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/mon.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 559
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/nan.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1940
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/nlist.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 902
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/nsaddr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 754
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/nserve.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4786
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/poll.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 378
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/prof.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 985
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/pwd.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 564
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/regexp.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 8016
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/reloc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2216
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/rje.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2888
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/scnhdr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2833
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/search.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 489
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/setjmp.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 572
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/sgtty.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1689
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/signal.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 402
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/stand.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2314
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/stdio.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2470
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/storclass.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1894
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/string.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 579
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/stropts.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 377
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/strselect.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2041
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/syms.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5229
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/termio.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 349
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/time.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 681
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/tiuser.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 373
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/tp_defs.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 464
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/unistd.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1179
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/ustat.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 496
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/utmp.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1696
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/values.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4585
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/include/varargs.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 628
+      },
+      {
+        "type": "d",
+        "path": "/new1.1",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new1.2",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      }
+    ]
+  },
+  "cc2": {
+    "image": "C_Programming_Language_2.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 32,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "cc2",
+    "stime": 549914027,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 9876
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1084
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1276
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist1.1",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2128
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist1.2",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2156
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/has_32b",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3963
+      },
+      {
+        "type": "f",
+        "path": "/install/has_mau",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3947
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/gencc",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4932
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/fpcc",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 77
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/list",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 34398
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/cc.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 42
+      },
+      {
+        "type": "d",
+        "path": "/new1.2",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new1.2/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new1.2/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new1.2/usr/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/acct.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1042
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/boot.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 508
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/boothdr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5756
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/buf.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3168
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/callo.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 483
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/cdump.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 686
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/cio_defs.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2232
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/clock.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 220
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/cmn_err.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 225
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/conf.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/crtctl.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2109
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/csr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1541
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/devcode.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 655
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/diagnostic.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2510
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/dir.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 173
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/diskette.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 237
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/dma.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2045
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/dsd.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1124
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/du_dep.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 521
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/edt.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1802
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/elog.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1724
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/erec.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4605
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/err.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 642
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/errno.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1730
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/fblk.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 139
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/fcntl.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1642
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/file.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1044
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/filsys.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1437
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/firmware.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 10710
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/flock.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1717
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/gate.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 262
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/hdeioctl.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2593
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/hdelog.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1265
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/id.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 10293
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/if.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5729
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/immu.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 10375
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/ino.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 646
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/inode.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2685
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/io.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1660
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/iobd.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 860
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/iobuf.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1750
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/ioctl.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 206
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/iu.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 6620
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/lboot.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1377
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/lla_ppc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1723
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/lock.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 199
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/map.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 879
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/mount.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 445
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/nvram.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2390
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/open.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1642
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/panregs.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 425
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/param.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 6453
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/pcb.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1958
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/pp_dep.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 711
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/ppc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1769
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/ppc_lla.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 6293
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/proc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3422
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/psw.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1713
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/pump.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 847
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/queue.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5677
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/reg.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 414
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/sbd.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1237
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/sectns.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 230
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/signal.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1109
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/sit.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1908
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/stat.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 920
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/stermio.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1438
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/sxt.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1948
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/sys3b.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2815
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/sysgdb.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 701
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/sysinfo.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 966
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/sysmacros.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2255
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/systm.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1807
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/tcon.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1371
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/termio.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4275
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/text.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 842
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/times.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 308
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/todc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 482
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/trace.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 242
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/ttold.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 656
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/tty.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4456
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/types.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3449
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/uadmin.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 146
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/user.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 7374
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/utsname.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 228
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/var.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 403
+      },
+      {
+        "type": "f",
+        "path": "/new1.2/usr/include/sys/vtoc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3147
+      },
+      {
+        "type": "d",
+        "path": "/new1.1",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new1.1/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new1.1/usr/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new1.1/usr/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/acct.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1042
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/boot.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 508
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/boothdr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5756
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/buf.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3168
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/callo.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 483
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/cdump.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 686
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/cio_defs.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2232
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/clock.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 220
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/cmn_err.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 225
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/conf.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/crtctl.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2109
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/csr.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1541
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/devcode.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 655
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/diagnostic.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2510
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/dir.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 173
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/dma.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2045
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/dsd.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1124
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/du_dep.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 521
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/edt.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1802
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/elog.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1724
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/erec.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4605
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/err.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 642
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/errno.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1730
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/fblk.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 139
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/fcntl.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1642
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/file.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1044
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/filsys.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1437
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/firmware.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 10710
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/flock.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1717
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/gate.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 262
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/hdeioctl.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2593
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/hdelog.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1219
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/id.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 10293
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/if.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5729
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/immu.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 10375
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/ino.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 646
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/inode.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2685
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/io.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1660
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/iobd.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 860
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/iobuf.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1750
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/ioctl.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 206
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/iu.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 6620
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/lboot.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1377
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/lla_ppc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1723
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/lock.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 199
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/map.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 879
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/mount.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 445
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/nvram.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1795
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/open.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1642
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/panregs.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 425
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/param.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 6453
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/pcb.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1958
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/pp_dep.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 711
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/ppc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1639
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/ppc_lla.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 6188
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/proc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3422
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/psw.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1713
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/pump.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 847
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/queue.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5677
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/reg.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 414
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/sbd.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1237
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/sectns.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 230
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/signal.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1109
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/sit.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1908
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/stat.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 920
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/stermio.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1438
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/sxt.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1948
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/sys3b.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2755
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/sysgdb.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 701
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/sysinfo.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 966
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/sysmacros.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2255
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/systm.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1807
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/tcon.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1371
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/termio.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4275
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/text.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 842
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/times.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 308
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/todc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 482
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/trace.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 242
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/ttold.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 656
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/tty.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4456
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/types.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3449
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/uadmin.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 146
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/user.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 7088
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/utsname.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 228
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/var.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 403
+      },
+      {
+        "type": "f",
+        "path": "/new1.1/usr/include/sys/vtoc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3147
+      }
+    ]
+  },
+  "sgs1": {
+    "image": "Software_Generation_Utilities_1.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 27,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "sgs1",
+    "stime": 549905004,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8755
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1287
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 680
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/has_32b",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3963
+      },
+      {
+        "type": "f",
+        "path": "/install/has_mau",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3947
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/sgs.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/new/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/ar",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 38844
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/as",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 119612
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/conv",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 39086
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/convert",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 28920
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/cprs",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 29690
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/dis",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 78884
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/dump",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 49638
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/ld",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 111212
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/lorder",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2023
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/nm",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 38488
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/obj",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 47904
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/size",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 25970
+      },
+      {
+        "type": "f",
+        "path": "/new/bin/strip",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 39910
+      }
+    ]
+  },
+  "sgs2": {
+    "image": "Software_Generation_Utilities_2.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 27,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "sgs2",
+    "stime": 549905616,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8755
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1287
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 680
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/has_32b",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3963
+      },
+      {
+        "type": "f",
+        "path": "/install/has_mau",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3947
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/sgs.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libcrypt.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 10852
+      },
+      {
+        "type": "d",
+        "path": "/new/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/cm4defs",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1386
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/crt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 730
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/crt0.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 568
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/crtn.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 302
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/fcrt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2591
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/fcrt0.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2427
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/fmcrt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3041
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/fmcrt0.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2881
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/pcrt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 850
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/libc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 318668
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/libc_s.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 269592
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/libld.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 20528
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/mcrt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1246
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/mcrt0.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1082
+      }
+    ]
+  },
+  "sgs3": {
+    "image": "Software_Generation_Utilities_3.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 27,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "sgs3",
+    "stime": 549905886,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8755
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1287
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 680
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/has_32b",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3963
+      },
+      {
+        "type": "f",
+        "path": "/install/has_mau",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3947
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/optim",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 78662
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/sgs.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libmalloc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 8528
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/llib-lmalloc.l",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 281
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/libp",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libp/libc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 350484
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libp/libm.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 54800
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libp/libmalloc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 8854
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/libp/libsm.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 23276
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/llib-lc",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 15266
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/llib-lc.ln",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 17124
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/llib-lm",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1510
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/llib-lm.ln",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1822
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/llib-port",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 7302
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/llib-port.ln",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 8898
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/m4",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 31140
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/tsort",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 43214
+      }
+    ]
+  },
+  "sgs4": {
+    "image": "Software_Generation_Utilities_4.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 27,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "sgs4",
+    "stime": 549912112,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8755
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1287
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 680
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/has_32b",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3963
+      },
+      {
+        "type": "f",
+        "path": "/install/has_mau",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3947
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/libm.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 52848
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/libPW.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 40512
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/libsm.a",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 22442
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/sgs.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/fp",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fp/libc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 307938
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fp/libsm.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 13958
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fp/libsfm.sa",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 13138
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fp/libm.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 39934
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/fpe",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/crt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 736
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/crt0.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 572
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/crtn.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 306
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/fcrt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2557
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/fcrt0.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2399
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/fmcrt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3009
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/fmcrt0.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2845
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/pcrt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 858
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/mcrt1.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1250
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/mcrt0.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1086
+      }
+    ]
+  },
+  "sgs5": {
+    "image": "Software_Generation_Utilities_5.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 27,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "sgs5",
+    "stime": 549912390,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8755
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1287
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 680
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/has_32b",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3963
+      },
+      {
+        "type": "f",
+        "path": "/install/has_mau",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3947
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/lib/newoptim",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 239208
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/sgs.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/fp",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/fp/libp",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fp/libp/libc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 338520
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fp/libp/libm.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 41878
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fp/libp/libsm.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 14780
+      }
+    ]
+  },
+  "sgs6": {
+    "image": "Software_Generation_Utilities_6.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 27,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "sgs6",
+    "stime": 549913289,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8755
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1287
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 680
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/has_32b",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3963
+      },
+      {
+        "type": "f",
+        "path": "/install/has_mau",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3947
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/sgs.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 49
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/fpe",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/libc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 309700
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/fpe/libp",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/fpe/libp/libc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 340266
+      }
+    ]
+  },
+  "sccs": {
+    "image": "Source_Code_Control_Utilities.img",
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 27,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "sccs",
+    "stime": 539017721,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 531
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1807
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 618
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/admin",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 46618
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/cdc",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 46268
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/comb",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 34342
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/delta",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 56106
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/get",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 51020
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/prs",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 42168
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/rmdel",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 46270
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/sact",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 32530
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/sccsdiff",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1470
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/unget",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 32530
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/val",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 18192
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/vc",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 20170
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/what",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 12794
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/help",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/ad",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4206
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/bd",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1269
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/cb",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 711
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/cm",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2554
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/cmds",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5400
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/co",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4198
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/de",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3402
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/default",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 218
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/ge",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2092
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/he",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 371
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/prs",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 875
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/rc",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2323
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/un",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 688
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/ut",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2399
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/vc",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2480
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/help/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/lib/help2",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 13962
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/help/lib/help",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 11322
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/sccs.name",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 30
+      }
+    ]
+  }
+}

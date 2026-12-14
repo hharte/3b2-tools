@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: MIT OR Apache-2.0 -->
+<!-- Copyright 2026 Howard M. Harte -->
+
+<language_definitions>
+
+  <language processor="WE32100"
+            endian="big"
+            size="32"
+            variant="default"
+            version="1.0"
+            slafile="we32100.sla"
+            processorspec="we32100.pspec"
+            id="WE32100:BE:32:default">
+    <description>AT&amp;T Western Electric WE 32100 32-bit Big-Endian (3B2/300, /310, /400, /500, /600)</description>
+    <compiler name="default" spec="we32100.cspec" id="default"/>
+  </language>
+
+  <language processor="WE32200"
+            endian="big"
+            size="32"
+            variant="default"
+            version="1.0"
+            slafile="we32200.sla"
+            processorspec="we32100.pspec"
+            id="WE32200:BE:32:default">
+    <description>AT&amp;T Western Electric WE 32200 32-bit Big-Endian (3B2/700, /1000)</description>
+    <compiler name="default" spec="we32100.cspec" id="default"/>
+  </language>
+
+</language_definitions>

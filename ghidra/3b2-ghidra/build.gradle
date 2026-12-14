@@ -1,0 +1,108 @@
+/* SPDX-License-Identifier: MIT OR Apache-2.0 */
+/* Copyright 2026 Howard M. Harte */
+// Builds the AT&T 3B2 (WE 32100 / WE 32200) Ghidra extension.
+//
+// Usage:
+//
+//     gradle -PGHIDRA_INSTALL_DIR=$GHIDRA_INSTALL_DIR buildExtension
+//
+// Or set GHIDRA_INSTALL_DIR in the environment.  The built extension zip is
+// written to dist/.
+
+import javax.inject.Inject
+import org.gradle.api.DefaultTask
+import org.gradle.api.GradleException
+import org.gradle.api.file.RegularFileProperty
+import org.gradle.api.provider.Property
+import org.gradle.api.tasks.Input
+import org.gradle.api.tasks.InputFile
+import org.gradle.api.tasks.OutputFile
+import org.gradle.api.tasks.TaskAction
+import org.gradle.internal.os.OperatingSystem
+import org.gradle.process.ExecOperations
+
+def ghidraInstallDir = providers.environmentVariable('GHIDRA_INSTALL_DIR')
+    .orElse(providers.gradleProperty('GHIDRA_INSTALL_DIR'))
+    .orNull
+if (!ghidraInstallDir) {
+    throw new GradleException('Set GHIDRA_INSTALL_DIR to the Ghidra installation')
+}
+
+apply from: file("${ghidraInstallDir}/support/buildExtension.gradle")
+
+tasks.register('distributeExtension') {
+    group = 'Ghidra'
+    dependsOn 'buildExtension'
+}
+
+repositories {
+}
+
+dependencies {
+}
+
+buildExtension.exclude 'gradle/**'
+buildExtension.exclude '.gradle/**'
+buildExtension.exclude 'build/**'
+
+// Gradle 9 does not allow project.exec in a task action; use injected ExecOperations.
+abstract class CompileWe32SleighTask extends DefaultTask {
+    @Inject abstract ExecOperations getExecOps()
+
+    @InputFile abstract RegularFileProperty getSlaspec()
+    @InputFile abstract RegularFileProperty getSincFile()
+    @Input abstract Property<String> getSleighBinPath()
+    @OutputFile abstract RegularFileProperty getOutSla()
+
+    @TaskAction
+    void compile() {
+        def spec      = slaspec.get().asFile
+        def langDir   = spec.parentFile
+        def sleighBin = new File(sleighBinPath.get())
+        def isWindows = OperatingSystem.current().isWindows()
+
+        execOps.exec {
+            workingDir langDir
+            if (isWindows) {
+                commandLine 'cmd', '/c', "\"${sleighBin.absolutePath}\" ${spec.name}"
+            } else {
+                commandLine sleighBin.absolutePath, spec.name
+            }
+        }
+
+        def builtSla = outSla.get().asFile
+        if (!builtSla.exists()) {
+            throw new GradleException("sleigh compile produced no output at ${builtSla}")
+        }
+        logger.lifecycle("compileSleigh -> ${builtSla}")
+    }
+}
+
+def _isWindows = OperatingSystem.current().isWindows()
+def _sleighBin = "${ghidraInstallDir}/support/" + (_isWindows ? 'sleigh.bat' : 'sleigh')
+
+def compileWe32100Sleigh = tasks.register('compileWe32100Sleigh', CompileWe32SleighTask) {
+    group = 'Ghidra'
+    description = 'Compile WE 32100 SLEIGH specification (we32100.sla)'
+    slaspec.set(file('data/languages/we32100.slaspec'))
+    sincFile.set(file('data/languages/we32100.sinc'))
+    sleighBinPath.set(_sleighBin)
+    outSla.set(file('data/languages/we32100.sla'))
+}
+
+def compileWe32200Sleigh = tasks.register('compileWe32200Sleigh', CompileWe32SleighTask) {
+    group = 'Ghidra'
+    description = 'Compile WE 32200 SLEIGH specification (we32200.sla)'
+    slaspec.set(file('data/languages/we32200.slaspec'))
+    sincFile.set(file('data/languages/we32100.sinc'))
+    sleighBinPath.set(_sleighBin)
+    outSla.set(file('data/languages/we32200.sla'))
+}
+
+tasks.register('compileSleigh') {
+    group = 'Ghidra'
+    description = 'Compile WE 32100 and WE 32200 SLEIGH specifications'
+    dependsOn compileWe32100Sleigh, compileWe32200Sleigh
+}
+
+buildExtension.dependsOn 'compileSleigh'

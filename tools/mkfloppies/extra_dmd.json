@@ -1,0 +1,7352 @@
+{
+  "dmd_application_development_utilities_1": {
+    "image": "DMD_Application_Development_Utilities_1.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 8,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "apdev1",
+    "stime": 482530188,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5112
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 265
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 339
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1496
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 23
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdapdev.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 38
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/dmdar",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 11
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/dmdcc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 25760
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/dmdebug",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 105156
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/icon",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32as",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 16
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32cc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 16
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32conv",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 18
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32cprs",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 18
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32dis",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 17
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32dump",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 18
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/16x16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/face48",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/large",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/texture16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/m32",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/sgs",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/32ld",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/diag",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug/host",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  },
+  "dmd_application_development_utilities_2": {
+    "image": "DMD_Application_Development_Utilities_2.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 25,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "apdev2",
+    "stime": 482530232,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5112
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 265
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 339
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1496
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 23
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdapdev.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 38
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32ld",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 16
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32list",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 18
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32lorder",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 20
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32nm",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 16
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32size",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 18
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/m32strip",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 19
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/16x16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/CATALOG",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 16
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/CATALOG.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/CATALOG.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 38992
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/aim",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/aim-n",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/aim-p",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-b",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-b-double",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 177
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-b-fat",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-b-fat1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 168
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-b-med",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-b-turn",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 167
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-b-wrap",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-blit",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-cur1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-cur1move",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 174
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-cur2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-curled",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-from",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-into",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-move",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-turn",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-w-double",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-w-fat",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/arrow-wrap",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/attinvlogo",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/attlogo",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/banana",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 430
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/bell",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/bitblt",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/blackborder",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/blah",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/boot",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/boundarypad",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/brain",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/btllogo",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/bulb",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/bullseye",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/bunny",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/bunnyface",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/caret",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/carnegie",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/champagne",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/check",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/cinco",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/circle",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/cleanup",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/clock",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/cockmouse",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/coffeecup",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/confirm",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/copier",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/copydisk",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/corner",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/cross-n",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/cross-p",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/crosshairs",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 169
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/cup1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/cup2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/deadflower",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/deadmouse",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/diagmouse",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/dice1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/dice2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/dice3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/dice4",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/dice5",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/dice6",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/die",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/digitalwatch",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/dominion1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/dominion2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/dont",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawbox",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawboxthumb",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawcaret",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawcelloff",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawcellon",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawcenter",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawdelwindow",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 174
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawdoublearr",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawhalfbox",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawidle",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawmovewindow",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 171
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawnewwindow",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 170
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawsplitbox",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawsplitwind",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 172
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/drawthumb",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/egg",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 156
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/ellipse",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/eye",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/father",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/firecracker",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/flag1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/flag2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/flower",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/frank",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/ftpcursor",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/ftpsquare1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/ftpsquare2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/george",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/ghost",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/glasses",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/goaway",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/grab-closed",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/grab-open",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/grapes",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/grid",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/groundhog",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/guillotine",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/gun",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/halloween",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/hand",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/hand-smalltalk",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/hand1",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/hanukah",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/heart",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/help",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/hook",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/hourglass",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/hung",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/ilovenewyork",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/impossifork",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/invert",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/junction",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/kitten",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/libcursor",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/magnify",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/mayday",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/mcsquare",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/menu",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/menu1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/menu12",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/menu123",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/menu13",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/menu2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/menu23",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/menu3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/microscope",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/mit",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 156
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/mother",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/mouse",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/mouseblue",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/mousered",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/mouseyellow",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/norges",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/note1-1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/note1-16",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/note1-2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/note1-4",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/note1-8",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/ok",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 154
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/okraplant",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/oldcar",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/oldcoffeecup",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/oops",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/pacghost-d",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/pacghost-l",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/pacghost-r",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/pacghost-u",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/page",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/pageslice",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/palm",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/paragraph",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 174
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/paragraph-move",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 192
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/pen",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/phone",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/phonecall",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/puf",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/questionmark1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 173
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/questionmark2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 170
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/racecar",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/readthis",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/receive",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/saturn1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/saturn2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/scale",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/scale1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/scroll",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/section",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 173
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/section-move",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 184
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/send",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/settingsun",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/sham",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/shear",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/ski",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 156
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/skull",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/sleep",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/smiley",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/softball",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/stanford",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/startrek",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/stretch",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/sunset",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/sweep",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/sweeportrack",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/target",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/target1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/target3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/tex",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 156
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/texture",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/thumbingcur",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 168
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/thumbmarker",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/thumbmarker1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 173
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/thumbsdown",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/thumbsup",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/tinymouse",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/trashcan",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/tree",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/triangle",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/turkey",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/vesuvius",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/virus",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/window-cur",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/window-del",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/yum",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/16x16/zot",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/face48",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/Catalog.c",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3652
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/Catalog.m",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5698
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/Face",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 16679
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/Face.c",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1711
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/acsnet",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/adm",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/ap",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/bart",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/bbc",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/bgs",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/bin",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/bwk",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/chaos",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/cow",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/daemon",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/dan",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/davef",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/dectalk",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/dmr",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/ecc",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/jdj",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/jerq",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/ken",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/mailerdaemon",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/mandrill",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/ojb",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/owl1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/owl2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/owl3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/rob",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/root",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/ross",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/sys",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/turkey",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/unknown",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/face48/uucp",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/large",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/CATALOG",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 16
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/CATALOG.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3861
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/CATALOG.m",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 35702
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/banana",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 600
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/bigswitch1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/bigswitch2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/boss",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1450
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/clef",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 328
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/clef1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 328
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/cube",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 390
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/cube1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 480
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/cube2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 704
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/digital",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 704
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/digital1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 704
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/font",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1015
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/fourarrows",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1056
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/texture16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/m32",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/sgs",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/32ld",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/diag",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug/host",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  },
+  "dmd_application_development_utilities_3": {
+    "image": "DMD_Application_Development_Utilities_3.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 16,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "apdev3",
+    "stime": 482530315,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5112
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 265
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 339
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1496
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 23
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdapdev.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 38
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/16x16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/face48",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/large",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/guitar",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1450
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/homarauder",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 700
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/letter",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 572
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/letters",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 814
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/menucursor",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 700
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/menucursors",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1450
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/nfont",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 700
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/nosmoking",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 924
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note1-1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 105
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note1-16",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 285
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note1-2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 285
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note1-32",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 285
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note1-4",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 285
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note1-8",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 285
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note3-16",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 285
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note3-32",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 285
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note3-4",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 285
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/note3-8",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 285
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/pacman2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 480
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/pacmen",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 400
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/skull",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 700
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/smallclef",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 256
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/smallclef1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 420
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/strawberry",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 748
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/sweepcursor",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 700
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/switches",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 725
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/tinynumbers",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 88
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/toggle1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1450
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/toggle2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1450
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/large/toggle3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1450
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/texture16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/INSPECT",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 13
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/INSPECT.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1713
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/INSPECT.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 37696
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/bats",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/bighex",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/bigweave",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/black",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/chainmail",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/checks",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/cobblestone",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/crabcan1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/crabcan2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/crabcan3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/crabtweed",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/darkgrey",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/dashes",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/diag1:3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/diag2:2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/diag3:1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/diagweave",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/eight1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/eight2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/el",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 156
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/ellipse",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/escherfish16",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/escherfish8",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/fence1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/fence2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/fence3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/fishes",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/freckles",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/grey",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/greysun",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/hex",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/horbar1:1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/inversegrey",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/ironcoat",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/kapow",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/lightgrey",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/money",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/plaid4:4",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/plaid8:8",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/six",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 157
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/small+bighex",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/smallhex",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/smile",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/snake",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/spiral",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/squareknot",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/stars",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/stars1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/texture.icon",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 19865
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/tweed",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 164
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/tweed+cross",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 158
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/tweed+plus2:2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 167
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/tweed+plus4:3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 167
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/tweed+plus4:4",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 168
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/tweed+plus5:5",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 167
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/tweeddish",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/ubalu",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/ubalu2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/vampire",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/verbar1:1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/verbar1:3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/verbar2:2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/verbar3:1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/verbar4:4",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/vertigo",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 161
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/vibration",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 163
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/weave",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/weave2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/white",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/wiggly",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 160
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/icon/texture16/yin-yang",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 162
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/agent.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1361
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/blit.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4283
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/blitio.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 960
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/dmd.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4283
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/dmdio.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 960
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/dmdproc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3234
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/duart.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1206
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/font.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1437
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/jerq.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4283
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/jerqio.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 960
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/jerqproc.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3234
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/jioctl.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1751
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/kbd.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 502
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/keycodes.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1909
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/layer.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 925
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/line.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 853
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/mpx.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 8371
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/msgs.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 895
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/pandora.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 11276
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/queue.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1555
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/quiet.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 575
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/sa.h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 27239
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/sccsid.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 772
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/setup.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 5091
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/sys/2681.h",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 6714
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/sys/jioctl.h",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1751
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/sys/sccsid.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 772
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/sys/xt.h",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4936
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/include/sys/xtproto.h",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4810
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/cm4defs",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1392
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/comp",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 18
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/cpp",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 17
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/dmdebug.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 20508
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/icon.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 47726
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/m32",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/sgs",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/32ld",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/diag",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug/host",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  },
+  "dmd_application_development_utilities_4": {
+    "image": "DMD_Application_Development_Utilities_4.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 8,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "apdev4",
+    "stime": 482530410,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5112
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 265
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 339
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1496
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 23
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdapdev.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 38
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/16x16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/face48",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/large",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/texture16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/libc.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 15494
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/libj.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 114664
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/libmj.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 136100
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/libsys.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2840
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/lsym.8;7;3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 121812
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/m32",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/sgs",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/32ld",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/diag",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug/host",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  },
+  "dmd_application_development_utilities_5": {
+    "image": "DMD_Application_Development_Utilities_5.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 8,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "apdev5",
+    "stime": 482530488,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5112
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 265
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 339
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1496
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 23
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdapdev.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 38
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/16x16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/face48",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/large",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/icon/texture16",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/include/sys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/lsym.8;7;5",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 104426
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/m32",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/m32/libg.a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 638
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/mpxmap",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 110
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/optim",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 19
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/sgs",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/32ld",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/diag",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdebug/host",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/icon",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  },
+  "dmd_core_utilities_1": {
+    "image": "DMD_Core_Utilities_1.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 11,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "core1",
+    "stime": 781833489,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5223
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1878
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 338
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 35
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 84
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdcore.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 19
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/Setup",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1449
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/32ld",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 23520
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/32reloc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 16764
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/demo",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 485
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/dmdcat",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 421
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/dmdp",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1093
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/hp2621",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 109
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/ismpx",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 10176
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/jim",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 60765
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/jimunpack",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1168
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/jterm",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 340
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/jwin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 10240
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/jx",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 15684
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/layers",
+        "mode": "4755",
+        "uid": 2,
+        "gid": 2,
+        "size": 50116
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/lens",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 68
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/lpg",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 43
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/relogin",
+        "mode": "4755",
+        "uid": 2,
+        "gid": 2,
+        "size": 25831
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/screendump",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 81
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/sysmon",
+        "mode": "4755",
+        "uid": 2,
+        "gid": 2,
+        "size": 34105
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/tek4014",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 104
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/twid",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 19
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/xtd",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 18763
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/xts",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 20057
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/xtt",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 19795
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/dmdck",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 8963
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/doc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/doc/screendump.1",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1497
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/doc/termcap",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 293
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/doc/terminfo",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1334
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/file.c",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 11222
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/file.mk",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 595
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/bcan",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 26922
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/blitblt.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 60689
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/crtm.o",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1238
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/demobin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demobin/clock",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 90
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demobin/clock1",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 92
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demobin/dmdlock",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 101
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demobin/hlife",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 9492
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demobin/life",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 105
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demobin/memory",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1197
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/demolib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1876
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/b",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1818
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/ball",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4528
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/bounce",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2168
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/calc",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 10726
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/clock",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 7682
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/clock1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 7000
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/clock2",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 11778
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/dmdlock",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1736
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/doodle",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1462
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/juggle",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 5688
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/life",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 10638
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/m",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3642
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/maxwell",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 6966
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/memory",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 6228
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/nball",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4434
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/rae",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 7180
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/demolibsa",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/layersys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/calc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/layers",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/life",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/memory",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/sa",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/smiley",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdp",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt/uts",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt/uts/3b2",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt/uts/3b2/cf",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt/uts/3b2/io",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  },
+  "dmd_core_utilities_2": {
+    "image": "DMD_Core_Utilities_2.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 10,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "core2",
+    "stime": 781836460,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5223
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1878
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 338
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 35
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 84
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdcore.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 19
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/mc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 21390
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/doc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/demobin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/demolib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/rose",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 5120
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/scope",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 12602
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/weird",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3862
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolib/worm",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 28732
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/demolibsa",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/a",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4814
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/b",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4326
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/ball",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 6516
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/bltdemo",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4150
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/bounce",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4804
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/disc",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4748
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/doodle",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4304
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/elevator",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4512
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/m",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 5952
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/moire",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4404
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/munch",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3894
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/nball",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 6456
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/one",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4260
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/rae",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 7940
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/smiley",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 12794
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/spheres",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4900
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/weird",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 6070
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/demolibsa/win",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 7500
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/dmdp.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 27674
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/hostagent.o",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2981
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/hp2621.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 13294
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/jim.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 34724
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/jpcbs.o",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2430
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/jxmap",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 206
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/l.o",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 1190
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/layersys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/layersys/lsys.8;7;3",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 150810
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/layersys/lsys.8;7;5",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/lens.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 14574
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/set_enc.j",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 3648
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/set_enc.sh",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 388
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/sysint",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 15156
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/sysmon.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 4558
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/libt5620.a",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 17512
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/t5620",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 25520
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/t5620.j",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 5116
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/t5620.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 6144
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/tek4014.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 38648
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/calc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/layers",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/life",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/memory",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/sa",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/smiley",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdp",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt/uts",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt/uts/3b2",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt/uts/3b2/cf",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/xt/uts/3b2/io",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  },
+  "dmd_core_utilities_3": {
+    "image": "DMD_Core_Utilities_3.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 13,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "core3",
+    "stime": 781836511,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5223
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1878
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 338
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 35
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 84
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdcore.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 19
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/doc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/demobin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/demolib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/demolibsa",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib/layersys",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/twid.m",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 32900
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/version",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 17660
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/xt.master",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 233
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/xt.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 22110
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/calc",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/calc/calc.1",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3393
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/calc/calc.sh",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 55
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/calc/cell.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4336
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/calc/key.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2906
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/calc/main.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4141
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/calc/makefile",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 824
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/demo.sh",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 485
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/layers",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/a.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1159
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/b.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1119
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/ball.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2330
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/bounce.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1706
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/clock.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3271
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/clock.sh",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 90
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/clock1.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2703
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/clock1.sh",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 92
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/clock2.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 11775
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/dmdlock.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1473
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/dmdlock.sh",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 101
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/doodle.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 912
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/juggle.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3446
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/m.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3422
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/makefile",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1239
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/maxwell.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 5956
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/mazewar.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1243
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/memory.sh",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1197
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/nball.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2276
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/rae.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4923
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/rose.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3378
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/scope.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 5705
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/layers/weird.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2167
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/life",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/life/hlife.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1640
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/life/life.sh",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 105
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/life/makefile",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 949
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/life/mlife.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 7899
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/makefile",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1714
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/memory",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/memory/drawmap.c",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3120
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/memory/ltoa.c",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 654
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/memory/makefile",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 699
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/memory/mapsub.c",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3026
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/memory/memory.c",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1876
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/memory/memory.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1071
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/memory/memory.sh",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 59
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/memory/remaining.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1083
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/sa",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/a.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1147
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/b.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 883
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/ball.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2267
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/bltdemo.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 886
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/bounce.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1560
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/disc.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 503
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/doodle.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1011
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/elevator.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1244
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/m.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3349
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/makefile",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1085
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/moire.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1451
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/munch.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1100
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/nball.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2213
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/one.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1023
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/rae.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4815
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/spheres.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1595
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/weird.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2076
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/sa/win.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4153
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/smiley",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/smiley/explode.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 2076
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/smiley/makefile",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 749
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/smiley/smiley.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 7623
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/smiley/smileyf.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 10901
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/demo/worm",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/worm/but.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 5268
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/worm/but.h",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1037
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/worm/makefile",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 728
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/worm/pit.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 5838
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/demo/worm/worm.c",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 11656
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src/dmdp",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/README",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 21584
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/citoh.c",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2932
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/dmdp.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 7674
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/h.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 4379
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/hp.c",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3758
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/makefile",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2318
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/misc.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1810
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/pbits.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 3424
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/printer.c",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 917
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/printer.h",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1206
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/s.o",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 5496
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/src/dmdp/tty.c",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 4260
+      }
+    ]
+  },
+  "dmd_optional_fonts_1": {
+    "image": "DMD_Optional_Fonts_1.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 9,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "opt1",
+    "stime": 482530751,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2991
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2588
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 23
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 22
+      },
+      {
+        "type": "f",
+        "path": "/install/CPIO",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 338944
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      }
+    ]
+  },
+  "dmd_optional_fonts_2": {
+    "image": "DMD_Optional_Fonts_2.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 9,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "opt2",
+    "stime": 482530806,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2991
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2588
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 23
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 22
+      },
+      {
+        "type": "f",
+        "path": "/install/CPIO",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 354816
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      }
+    ]
+  },
+  "dmd_text_graphics_utilities_1": {
+    "image": "DMD_Text_Graphics_Utilities_1.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 8,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "text1",
+    "stime": 482530854,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5154
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 83
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 338
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 156
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 23
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdtext.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 28
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/Jpic",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 113703
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/cip",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 206
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/proof",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 32560
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/bin/unproof",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 15678
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/font",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/font/CPIO",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/font/CPIO/font.1",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 172544
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  },
+  "dmd_text_graphics_utilities_2": {
+    "image": "DMD_Text_Graphics_Utilities_2.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 8,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "text2",
+    "stime": 482530890,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5154
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/setup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 83
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 338
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 156
+      },
+      {
+        "type": "f",
+        "path": "/install/unsetup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 23
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/dmdtext.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 28
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/font",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/font/CPIO",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/font/CPIO/font.2",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 305664
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/lib",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/cip.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 82714
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/dmd/lib/proof.m",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 16162
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/dmd/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  }
+}

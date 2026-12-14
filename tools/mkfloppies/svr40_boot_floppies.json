@@ -1,0 +1,1832 @@
+{
+  "v4Boot": {
+    "ndisks": 3,
+    "disk_size": 728064,
+    "fs_off": 9216,
+    "bsize": 512,
+    "isize": 54,
+    "fsize": 3226,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "4.0/1",
+    "stime": 790412454,
+    "entries": [
+      {
+        "type": "f",
+        "path": "/unix",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 388912
+      },
+      {
+        "type": "f",
+        "path": "/dgmon",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 208
+      },
+      {
+        "type": "f",
+        "path": "/filledt",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 19604
+      },
+      {
+        "type": "d",
+        "path": "/dgn",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/dgn/edt_data",
+        "mode": "0400",
+        "uid": 0,
+        "gid": 0,
+        "size": 2040
+      },
+      {
+        "type": "f",
+        "path": "/dgn/.edt_swapp",
+        "mode": "0400",
+        "uid": 0,
+        "gid": 0,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/dev",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/dev/SA",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/dev/rSA",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/dev/term",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/dev/pts",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "b",
+        "path": "/dev/boot",
+        "mode": "0400",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 135
+      },
+      {
+        "type": "c",
+        "path": "/dev/console",
+        "mode": "0622",
+        "uid": 0,
+        "gid": 3,
+        "major": 0,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/systty",
+        "mode": "0622",
+        "uid": 0,
+        "gid": 3,
+        "major": 0,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/syscon",
+        "mode": "0622",
+        "uid": 0,
+        "gid": 3,
+        "major": 0,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/contty",
+        "mode": "0622",
+        "uid": 0,
+        "gid": 3,
+        "major": 0,
+        "minor": 1
+      },
+      {
+        "type": "b",
+        "path": "/dev/icd0",
+        "mode": "0666",
+        "uid": 0,
+        "gid": 3,
+        "major": 31,
+        "minor": 0
+      },
+      {
+        "type": "b",
+        "path": "/dev/icd1",
+        "mode": "0666",
+        "uid": 0,
+        "gid": 3,
+        "major": 31,
+        "minor": 1
+      },
+      {
+        "type": "b",
+        "path": "/dev/swap",
+        "mode": "0666",
+        "uid": 0,
+        "gid": 3,
+        "major": 31,
+        "minor": 1
+      },
+      {
+        "type": "d",
+        "path": "/dev/sad",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "c",
+        "path": "/dev/sad/admin",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 30,
+        "minor": 1
+      },
+      {
+        "type": "c",
+        "path": "/dev/sad/user",
+        "mode": "0666",
+        "uid": 0,
+        "gid": 3,
+        "major": 30,
+        "minor": 0
+      },
+      {
+        "type": "d",
+        "path": "/dev/dsk",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 128
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 129
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 130
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 131
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 132
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 133
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s6",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 134
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 135
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 0
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 1
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 2
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 3
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 4
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 5
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s6",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 6
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 7
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s8",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 8
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s9",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 9
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sa",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 10
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sb",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 11
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sc",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 12
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sd",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 13
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0se",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 14
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sf",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 15
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 16
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 17
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 18
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 19
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 20
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 21
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s6",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 22
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 23
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s8",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 24
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s9",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 25
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sa",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 26
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sb",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 27
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sc",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 28
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sd",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 29
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1se",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 30
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sf",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 31
+      },
+      {
+        "type": "c",
+        "path": "/dev/hdelog",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 16,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/kmem",
+        "mode": "0440",
+        "uid": 3,
+        "gid": 3,
+        "major": 19,
+        "minor": 1
+      },
+      {
+        "type": "c",
+        "path": "/dev/mem",
+        "mode": "0440",
+        "uid": 3,
+        "gid": 3,
+        "major": 19,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/null",
+        "mode": "0666",
+        "uid": 0,
+        "gid": 3,
+        "major": 19,
+        "minor": 2
+      },
+      {
+        "type": "c",
+        "path": "/dev/zero",
+        "mode": "0666",
+        "uid": 0,
+        "gid": 3,
+        "major": 19,
+        "minor": 3
+      },
+      {
+        "type": "d",
+        "path": "/dev/rdsk",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 128
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 129
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 130
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 131
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 132
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 133
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s6",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 134
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 135
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 1
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 2
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 3
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 4
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 5
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s6",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 6
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 7
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s8",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 8
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s9",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 9
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sa",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 10
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sb",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 11
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sc",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 12
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sd",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 13
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0se",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 14
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sf",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 15
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 16
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 17
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 18
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 19
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 20
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 21
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s6",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 22
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 23
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s8",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 24
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s9",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 25
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sa",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 26
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sb",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 27
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sc",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 28
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sd",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 29
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1se",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 30
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sf",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 31
+      },
+      {
+        "type": "c",
+        "path": "/dev/rroot",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 0
+      },
+      {
+        "type": "b",
+        "path": "/dev/root",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/tty",
+        "mode": "0666",
+        "uid": 0,
+        "gid": 3,
+        "major": 20,
+        "minor": 0
+      },
+      {
+        "type": "d",
+        "path": "/dev/fd",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/tmp",
+        "mode": "0777",
+        "uid": 4,
+        "gid": 4
+      },
+      {
+        "type": "d",
+        "path": "/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/TIMEZONE",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 135
+      },
+      {
+        "type": "f",
+        "path": "/etc/inittab",
+        "mode": "0664",
+        "uid": 0,
+        "gid": 3,
+        "size": 252
+      },
+      {
+        "type": "f",
+        "path": "/etc/iu.ap",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 107
+      },
+      {
+        "type": "f",
+        "path": "/etc/mnttab",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 2,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/etc/group",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 188
+      },
+      {
+        "type": "f",
+        "path": "/etc/passwd",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 797
+      },
+      {
+        "type": "f",
+        "path": "/etc/shadow",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "size": 290
+      },
+      {
+        "type": "d",
+        "path": "/etc/fs",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/etc/fs/bfs",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/fs/bfs/fsck",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 37120
+      },
+      {
+        "type": "f",
+        "path": "/etc/fs/bfs/mkfs",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 23316
+      },
+      {
+        "type": "f",
+        "path": "/etc/fs/bfs/mount",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 29664
+      },
+      {
+        "type": "d",
+        "path": "/etc/fs/s5",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/fs/s5/fsck",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 57888
+      },
+      {
+        "type": "f",
+        "path": "/etc/fs/s5/mkfs",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 24880
+      },
+      {
+        "type": "f",
+        "path": "/etc/fs/s5/mount",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 26660
+      },
+      {
+        "type": "d",
+        "path": "/etc/fs/fd",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/fs/fd/mount",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 23576
+      },
+      {
+        "type": "d",
+        "path": "/inst",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/inst/bin",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/ckdf",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1413
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/fstabmnt",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1258
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/fsys",
+        "mode": "0550",
+        "uid": 0,
+        "gid": 0,
+        "size": 7332
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/partition",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 22383
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/pdinfo",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 7724
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/dswap",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6636
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/sysfsck",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2416
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/ttyset",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5688
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/pnewboot",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5248
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/fstab",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 492
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/scat",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1524
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/dlabelit",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 15336
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/movefiles",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 413
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/optpart",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 7156
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/savefiles",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 48
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/toNfstab",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3976
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/upgrade",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 12541
+      },
+      {
+        "type": "d",
+        "path": "/inst/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/define",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 3292
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/define.min",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 409
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/do_setup",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1647
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/inittabh",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 252
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/inittabl",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 323
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/inittabt",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 252
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/inittabht",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 253
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/instf",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 9202
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/asktype",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6726
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/instl",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2735
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/instt",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3913
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/instth",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 11918
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/instht",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2721
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/insth",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 13361
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/p_check",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3186
+      },
+      {
+        "type": "d",
+        "path": "/inst/final",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/inst/final/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/inst/final/usr/lbin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/askx",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3608
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/fsinfo",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 10172
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/ignore",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 76
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/vmkfs",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 23456
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/mklost+found",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 810
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/rmkdir",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 321
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/rrmdir",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 592
+      },
+      {
+        "type": "d",
+        "path": "/inst/root",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/sbin",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/sbin/init",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 2,
+        "size": 56596
+      },
+      {
+        "type": "f",
+        "path": "/sbin/fmthard",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 34956
+      },
+      {
+        "type": "f",
+        "path": "/sbin/uadmin",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 19412
+      },
+      {
+        "type": "f",
+        "path": "/sbin/sh",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 0,
+        "size": 59252
+      },
+      {
+        "type": "f",
+        "path": "/sbin/sync",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 908
+      },
+      {
+        "type": "f",
+        "path": "/sbin/autopush",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 24968
+      },
+      {
+        "type": "f",
+        "path": "/sbin/umount",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 26676
+      },
+      {
+        "type": "d",
+        "path": "/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/usr/bin",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/expr",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 14820
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/false",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 315
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/ln",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 32868
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/rm",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 22576
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/true",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 307
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/cpio",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 94580
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/find",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 37944
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/mkdir",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 21380
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/rmdir",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 21332
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/chmod",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 23132
+      },
+      {
+        "type": "d",
+        "path": "/usr/sbin",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/sbin/chroot",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 23104
+      },
+      {
+        "type": "f",
+        "path": "/usr/sbin/newboot",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 48628
+      },
+      {
+        "type": "f",
+        "path": "/usr/sbin/prtvtoc",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 16096
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/mboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 848
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/boot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 11556
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/fs",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/fs/s5",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/fs/s5/df",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 29816
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/fs/bfs",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/fs/proc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/fs/events",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/var",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/var/adm",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/var/adm/utmp",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 2,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/stand",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/bin",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: MIT OR Apache-2.0 -->
+<!-- Copyright 2026 Howard M. Harte -->
+
+<!--
+  AT&T UNIX System V Release 3 / Release 4 (3B2) C compiler calling convention
+  for the WE 32100 and WE 32200 processors.
+
+  Stack & Call Architecture:
+    - The WE 32100 stack grows UPWARD (positive growth): PUSHW writes at [sp]
+      and increments sp by 4; POPW decrements sp by 4 and reads [sp].
+    - Caller pushes arguments onto the stack (left-to-right: arg0 at lowest
+      address), then executes CALL -4*nargs(%sp), target:
+        [sp]   = next_pc
+        [sp+4] = old %ap
+        %sp    = sp + 8
+        %ap    = &arg0
+    - Callee prologue executes SAVE %rn (typically %r3..%r8, or %fp if none):
+        [sp]   = old %fp
+        [sp+4..] = saved %rn..%r8
+        %sp    = sp + 28
+        %fp    = %sp
+      Local variables live at positive offsets from %fp (0(%fp), 4(%fp), ...).
+      Arguments live at positive offsets from %ap (0(%ap), 4(%ap), ...).
+    - Callee epilogue executes RESTORE %rn followed by RET:
+        RESTORE restores %fp and %rn..%r8 and sets %sp = %fp - 28.
+        RET pops saved %ap from [sp-4] and %pc from [sp-8], and sets
+        %sp = old %ap (discarding caller-pushed arguments).
+    - Return values: %r0 (up to 32 bits), %r0:%r1 (64-bit / double).
+    - Caller-saved (scratch): %r0, %r1, %r2.
+    - Callee-saved: %r3, %r4, %r5, %r6, %r7, %r8, %fp, %ap, %sp.
+-->
+<compiler_spec>
+
+  <data_organization>
+    <absolute_max_alignment value="0"/>
+    <machine_alignment value="4"/>
+    <default_alignment value="1"/>
+    <default_pointer_alignment value="4"/>
+    <pointer_size value="4"/>
+    <wchar_size value="4"/>
+    <short_size value="2"/>
+    <integer_size value="4"/>
+    <long_size value="4"/>
+    <long_long_size value="8"/>
+    <float_size value="4"/>
+    <double_size value="8"/>
+    <long_double_size value="8"/>
+    <size_alignment_map>
+      <entry size="1" alignment="1"/>
+      <entry size="2" alignment="2"/>
+      <entry size="4" alignment="4"/>
+      <entry size="8" alignment="4"/>
+    </size_alignment_map>
+  </data_organization>
+
+  <global>
+    <range space="ram"/>
+  </global>
+
+  <stackpointer register="sp" space="ram" growth="positive"/>
+
+  <returnaddress>
+    <varnode space="stack" offset="-8" size="4"/>
+  </returnaddress>
+
+  <default_proto>
+    <prototype name="__stdcall" extrapop="unknown" stackshift="-8">
+      <input>
+        <pentry minsize="1" maxsize="500" align="4">
+          <addr offset="-12" space="stack"/>
+        </pentry>
+      </input>
+      <output>
+        <pentry minsize="1" maxsize="4">
+          <register name="r0"/>
+        </pentry>
+        <pentry minsize="5" maxsize="8">
+          <addr space="join" piece1="r0" piece2="r1"/>
+        </pentry>
+      </output>
+      <unaffected>
+        <register name="r3"/>
+        <register name="r4"/>
+        <register name="r5"/>
+        <register name="r6"/>
+        <register name="r7"/>
+        <register name="r8"/>
+        <register name="fp"/>
+        <register name="ap"/>
+        <register name="sp"/>
+      </unaffected>
+      <killedbycall>
+        <register name="r0"/>
+        <register name="r1"/>
+        <register name="r2"/>
+      </killedbycall>
+    </prototype>
+  </default_proto>
+
+  <!-- Lightweight JSB/BSB subroutine convention (pushes only 4-byte return PC) -->
+  <prototype name="__jsb" extrapop="-4" stackshift="-4">
+    <input>
+      <pentry minsize="1" maxsize="4">
+        <register name="r0"/>
+      </pentry>
+      <pentry minsize="1" maxsize="4">
+        <register name="r1"/>
+      </pentry>
+      <pentry minsize="1" maxsize="4">
+        <register name="r2"/>
+      </pentry>
+    </input>
+    <output>
+      <pentry minsize="1" maxsize="4">
+        <register name="r0"/>
+      </pentry>
+    </output>
+    <unaffected>
+      <register name="r3"/>
+      <register name="r4"/>
+      <register name="r5"/>
+      <register name="r6"/>
+      <register name="r7"/>
+      <register name="r8"/>
+      <register name="fp"/>
+      <register name="ap"/>
+      <register name="sp"/>
+    </unaffected>
+    <killedbycall>
+      <register name="r0"/>
+      <register name="r1"/>
+      <register name="r2"/>
+    </killedbycall>
+  </prototype>
+
+</compiler_spec>

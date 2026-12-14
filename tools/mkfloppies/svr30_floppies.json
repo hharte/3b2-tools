@@ -1,0 +1,7503 @@
+{
+  "EU1": {
+    "fs_off": 9216,
+    "bsize": 512,
+    "isize": 28,
+    "fsize": 1404,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3.0/1",
+    "stime": 1421154586,
+    "entries": [
+      {
+        "type": "f",
+        "path": "/dgmon",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 208
+      },
+      {
+        "type": "f",
+        "path": "/filledt",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 17032
+      },
+      {
+        "type": "d",
+        "path": "/dgn",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/dgn/edt_data",
+        "mode": "0400",
+        "uid": 0,
+        "gid": 0,
+        "size": 2040
+      },
+      {
+        "type": "f",
+        "path": "/dgn/.edt_swapp",
+        "mode": "0400",
+        "uid": 0,
+        "gid": 0,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/dev",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/dev/SA",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "b",
+        "path": "/dev/SA/diskette1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 134
+      },
+      {
+        "type": "b",
+        "path": "/dev/SA/disk1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 6
+      },
+      {
+        "type": "b",
+        "path": "/dev/SA/disk2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 22
+      },
+      {
+        "type": "d",
+        "path": "/dev/rSA",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/rSA/diskette1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 134
+      },
+      {
+        "type": "c",
+        "path": "/dev/rSA/disk1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 6
+      },
+      {
+        "type": "c",
+        "path": "/dev/rSA/disk2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 22
+      },
+      {
+        "type": "b",
+        "path": "/dev/boot",
+        "mode": "0400",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 135
+      },
+      {
+        "type": "c",
+        "path": "/dev/console",
+        "mode": "0622",
+        "uid": 0,
+        "gid": 3,
+        "major": 0,
+        "minor": 0
+      },
+      {
+        "type": "l",
+        "path": "/dev/systty",
+        "target": "/dev/console"
+      },
+      {
+        "type": "l",
+        "path": "/dev/syscon",
+        "target": "/dev/console"
+      },
+      {
+        "type": "c",
+        "path": "/dev/contty",
+        "mode": "0622",
+        "uid": 0,
+        "gid": 3,
+        "major": 0,
+        "minor": 1
+      },
+      {
+        "type": "d",
+        "path": "/dev/dsk",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 128
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 129
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 130
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 131
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 132
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 133
+      },
+      {
+        "type": "l",
+        "path": "/dev/dsk/c0d0s6",
+        "target": "/dev/SA/diskette1"
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c0d0s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 135
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 0
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 1
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 2
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 3
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 4
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 5
+      },
+      {
+        "type": "l",
+        "path": "/dev/dsk/c1d0s6",
+        "target": "/dev/SA/disk1"
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 7
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s8",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 8
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0s9",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 9
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sa",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 10
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sb",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 11
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sc",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 12
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sd",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 13
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0se",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 14
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d0sf",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 15
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 16
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 17
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 18
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 19
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 20
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 21
+      },
+      {
+        "type": "l",
+        "path": "/dev/dsk/c1d1s6",
+        "target": "/dev/SA/disk2"
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 23
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s8",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 24
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1s9",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 25
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sa",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 26
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sb",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 27
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sc",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 28
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sd",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 29
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1se",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 30
+      },
+      {
+        "type": "b",
+        "path": "/dev/dsk/c1d1sf",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 31
+      },
+      {
+        "type": "c",
+        "path": "/dev/hdelog",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 16,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/kmem",
+        "mode": "0440",
+        "uid": 3,
+        "gid": 3,
+        "major": 19,
+        "minor": 1
+      },
+      {
+        "type": "c",
+        "path": "/dev/mem",
+        "mode": "0440",
+        "uid": 3,
+        "gid": 3,
+        "major": 19,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/null",
+        "mode": "0666",
+        "uid": 0,
+        "gid": 3,
+        "major": 19,
+        "minor": 2
+      },
+      {
+        "type": "d",
+        "path": "/dev/rdsk",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 128
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 129
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 130
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 131
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 132
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 133
+      },
+      {
+        "type": "l",
+        "path": "/dev/rdsk/c0d0s6",
+        "target": "/dev/rSA/diskette1"
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c0d0s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 135
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 1
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 2
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 3
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 4
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 5
+      },
+      {
+        "type": "l",
+        "path": "/dev/rdsk/c1d0s6",
+        "target": "/dev/rSA/disk1"
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 7
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s8",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 8
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0s9",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 9
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sa",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 10
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sb",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 11
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sc",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 12
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sd",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 13
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0se",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 14
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d0sf",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 15
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s0",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 16
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s1",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 17
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s2",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 18
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s3",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 19
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s4",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 20
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s5",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 21
+      },
+      {
+        "type": "l",
+        "path": "/dev/rdsk/c1d1s6",
+        "target": "/dev/rSA/disk2"
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s7",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 23
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s8",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 24
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1s9",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 25
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sa",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 26
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sb",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 27
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sc",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 28
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sd",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 29
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1se",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 30
+      },
+      {
+        "type": "c",
+        "path": "/dev/rdsk/c1d1sf",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 31
+      },
+      {
+        "type": "b",
+        "path": "/dev/root",
+        "mode": "0600",
+        "uid": 0,
+        "gid": 3,
+        "major": 17,
+        "minor": 0
+      },
+      {
+        "type": "c",
+        "path": "/dev/tty",
+        "mode": "0666",
+        "uid": 0,
+        "gid": 3,
+        "major": 20,
+        "minor": 0
+      },
+      {
+        "type": "l",
+        "path": "/dev/rifdsk00",
+        "target": "/dev/rdsk/c0d0s0"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rifdsk01",
+        "target": "/dev/rdsk/c0d0s1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rifdsk02",
+        "target": "/dev/rdsk/c0d0s2"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rifdsk03",
+        "target": "/dev/rdsk/c0d0s3"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rifdsk04",
+        "target": "/dev/rdsk/c0d0s4"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rifdsk05",
+        "target": "/dev/rdsk/c0d0s5"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rifdsk06",
+        "target": "/dev/rSA/diskette1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rifdsk07",
+        "target": "/dev/rdsk/c0d0s7"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk00",
+        "target": "/dev/rdsk/c1d0s0"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk01",
+        "target": "/dev/rdsk/c1d0s1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk02",
+        "target": "/dev/rdsk/c1d0s2"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk03",
+        "target": "/dev/rdsk/c1d0s3"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk04",
+        "target": "/dev/rdsk/c1d0s4"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk05",
+        "target": "/dev/rdsk/c1d0s5"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk06",
+        "target": "/dev/rSA/disk1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk07",
+        "target": "/dev/rdsk/c1d0s7"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk08",
+        "target": "/dev/rdsk/c1d0s8"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk09",
+        "target": "/dev/rdsk/c1d0s9"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk0a",
+        "target": "/dev/rdsk/c1d0sa"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk0b",
+        "target": "/dev/rdsk/c1d0sb"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk0c",
+        "target": "/dev/rdsk/c1d0sc"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk0d",
+        "target": "/dev/rdsk/c1d0sd"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk0e",
+        "target": "/dev/rdsk/c1d0se"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ridsk0f",
+        "target": "/dev/rdsk/c1d0sf"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ifdsk00",
+        "target": "/dev/dsk/c0d0s0"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ifdsk01",
+        "target": "/dev/dsk/c0d0s1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ifdsk02",
+        "target": "/dev/dsk/c0d0s2"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ifdsk03",
+        "target": "/dev/dsk/c0d0s3"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ifdsk04",
+        "target": "/dev/dsk/c0d0s4"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ifdsk05",
+        "target": "/dev/dsk/c0d0s5"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ifdsk06",
+        "target": "/dev/SA/diskette1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/ifdsk07",
+        "target": "/dev/dsk/c0d0s7"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk00",
+        "target": "/dev/dsk/c1d0s0"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk01",
+        "target": "/dev/dsk/c1d0s1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk02",
+        "target": "/dev/dsk/c1d0s2"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk03",
+        "target": "/dev/dsk/c1d0s3"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk04",
+        "target": "/dev/dsk/c1d0s4"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk05",
+        "target": "/dev/dsk/c1d0s5"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk06",
+        "target": "/dev/SA/disk1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk07",
+        "target": "/dev/dsk/c1d0s7"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk08",
+        "target": "/dev/dsk/c1d0s8"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk09",
+        "target": "/dev/dsk/c1d0s9"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk0a",
+        "target": "/dev/dsk/c1d0sa"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk0b",
+        "target": "/dev/dsk/c1d0sb"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk0c",
+        "target": "/dev/dsk/c1d0sc"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk0d",
+        "target": "/dev/dsk/c1d0sd"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk0e",
+        "target": "/dev/dsk/c1d0se"
+      },
+      {
+        "type": "l",
+        "path": "/dev/idsk0f",
+        "target": "/dev/dsk/c1d0sf"
+      },
+      {
+        "type": "l",
+        "path": "/dev/install",
+        "target": "/dev/SA/diskette1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rinstall",
+        "target": "/dev/rSA/diskette1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/diskette",
+        "target": "/dev/SA/diskette1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rdiskette",
+        "target": "/dev/rSA/diskette1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/rsave",
+        "target": "/dev/rSA/diskette1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/save",
+        "target": "/dev/SA/diskette1"
+      },
+      {
+        "type": "l",
+        "path": "/dev/mainstore",
+        "target": "/dev/mem"
+      },
+      {
+        "type": "d",
+        "path": "/tmp",
+        "mode": "0777",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/bin/cpio",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 36356
+      },
+      {
+        "type": "f",
+        "path": "/bin/expr",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 7006
+      },
+      {
+        "type": "f",
+        "path": "/bin/false",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 271
+      },
+      {
+        "type": "f",
+        "path": "/bin/find",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 21814
+      },
+      {
+        "type": "f",
+        "path": "/bin/ln",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 15144
+      },
+      {
+        "type": "f",
+        "path": "/bin/mkdir",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5416
+      },
+      {
+        "type": "f",
+        "path": "/bin/rm",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6620
+      },
+      {
+        "type": "f",
+        "path": "/bin/rmdir",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5362
+      },
+      {
+        "type": "f",
+        "path": "/bin/sh",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 0,
+        "size": 49172
+      },
+      {
+        "type": "f",
+        "path": "/bin/sync",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 410
+      },
+      {
+        "type": "f",
+        "path": "/bin/true",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 261
+      },
+      {
+        "type": "l",
+        "path": "/bin/mv",
+        "target": "/bin/ln"
+      },
+      {
+        "type": "l",
+        "path": "/bin/cp",
+        "target": "/bin/ln"
+      },
+      {
+        "type": "l",
+        "path": "/bin/rsh",
+        "target": "/bin/sh"
+      },
+      {
+        "type": "l",
+        "path": "/bin/u3b",
+        "target": "/bin/false"
+      },
+      {
+        "type": "l",
+        "path": "/bin/pdp11",
+        "target": "/bin/false"
+      },
+      {
+        "type": "l",
+        "path": "/bin/vax",
+        "target": "/bin/false"
+      },
+      {
+        "type": "l",
+        "path": "/bin/u370",
+        "target": "/bin/false"
+      },
+      {
+        "type": "l",
+        "path": "/bin/u3b5",
+        "target": "/bin/false"
+      },
+      {
+        "type": "l",
+        "path": "/bin/u3b15",
+        "target": "/bin/false"
+      },
+      {
+        "type": "l",
+        "path": "/bin/u3b2",
+        "target": "/bin/true"
+      },
+      {
+        "type": "d",
+        "path": "/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/fmthard",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 11662
+      },
+      {
+        "type": "f",
+        "path": "/etc/fsck",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 28084
+      },
+      {
+        "type": "f",
+        "path": "/etc/group",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 146
+      },
+      {
+        "type": "f",
+        "path": "/etc/init",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 2,
+        "size": 37758
+      },
+      {
+        "type": "f",
+        "path": "/etc/inittab",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 209
+      },
+      {
+        "type": "f",
+        "path": "/etc/mkfs",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8558
+      },
+      {
+        "type": "f",
+        "path": "/etc/passwd",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 836
+      },
+      {
+        "type": "f",
+        "path": "/etc/prtvtoc",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 10304
+      },
+      {
+        "type": "f",
+        "path": "/etc/uadmin",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 3160
+      },
+      {
+        "type": "f",
+        "path": "/etc/utmp",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 2,
+        "size": 0
+      },
+      {
+        "type": "l",
+        "path": "/etc/telinit",
+        "target": "/etc/init"
+      },
+      {
+        "type": "f",
+        "path": "/etc/fsys",
+        "mode": "0550",
+        "uid": 0,
+        "gid": 0,
+        "size": 4984
+      },
+      {
+        "type": "d",
+        "path": "/inst",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/inst/bin",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/fstabmnt",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 824
+      },
+      {
+        "type": "l",
+        "path": "/inst/bin/fsys",
+        "target": "/etc/fsys"
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/movefiles",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 365
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/partition",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8621
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/pdinfo",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 4114
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/savefiles",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 225
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/dswap",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 4224
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/sysfsck",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1534
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/ttyset",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3150
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/upgrade",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5340
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/pnewboot",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 4028
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/dlabelit",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5596
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/ckdf",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1301
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/fstab",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 327
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/optpart",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5427
+      },
+      {
+        "type": "f",
+        "path": "/inst/bin/scat",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 880
+      },
+      {
+        "type": "d",
+        "path": "/inst/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/define",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 1462
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/instf",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 13868
+      },
+      {
+        "type": "f",
+        "path": "/inst/etc/insth",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 7216
+      },
+      {
+        "type": "d",
+        "path": "/inst/final",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/inst/final/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/inst/final/usr/lbin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/askx",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3196
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/fsinfo",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 4180
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/ignore",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 69
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/mklost+found",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 803
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/rmkdir",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 314
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/rrmdir",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 585
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/usr/lbin/vmkfs",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5156
+      },
+      {
+        "type": "d",
+        "path": "/inst/hard",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/inst/hard/dev",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "b",
+        "path": "/inst/hard/dev/swap",
+        "mode": "0440",
+        "uid": 3,
+        "gid": 3,
+        "major": 17,
+        "minor": 1
+      },
+      {
+        "type": "d",
+        "path": "/inst/hard/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/inst/hard/etc/inittab",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 209
+      },
+      {
+        "type": "l",
+        "path": "/inst/hard/etc/inittab_rm",
+        "target": "/inst/hard/etc/inittab"
+      },
+      {
+        "type": "d",
+        "path": "/inst/root",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/inst/vtoc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/lib/mboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 718
+      },
+      {
+        "type": "f",
+        "path": "/lib/olboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 6208
+      },
+      {
+        "type": "d",
+        "path": "/shlib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/shlib/libc_s",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 66318
+      },
+      {
+        "type": "f",
+        "path": "/unix",
+        "mode": "0744",
+        "uid": 0,
+        "gid": 1,
+        "size": 182700
+      }
+    ]
+  },
+  "EU2": {
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 20,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3.0/2",
+    "stime": 1421154639,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/save",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/boot",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/bck",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/bin/basename",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 854
+      },
+      {
+        "type": "f",
+        "path": "/bin/cmp",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2696
+      },
+      {
+        "type": "f",
+        "path": "/bin/dd",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 11360
+      },
+      {
+        "type": "f",
+        "path": "/bin/df",
+        "mode": "4555",
+        "uid": 0,
+        "gid": 2,
+        "size": 7776
+      },
+      {
+        "type": "f",
+        "path": "/bin/dirname",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 654
+      },
+      {
+        "type": "f",
+        "path": "/bin/du",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3012
+      },
+      {
+        "type": "f",
+        "path": "/bin/kill",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1846
+      },
+      {
+        "type": "f",
+        "path": "/bin/echo",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 3650
+      },
+      {
+        "type": "f",
+        "path": "/bin/line",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 668
+      },
+      {
+        "type": "f",
+        "path": "/bin/ls",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 16960
+      },
+      {
+        "type": "f",
+        "path": "/bin/mesg",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2336
+      },
+      {
+        "type": "f",
+        "path": "/bin/newgrp",
+        "mode": "4755",
+        "uid": 0,
+        "gid": 3,
+        "size": 11024
+      },
+      {
+        "type": "f",
+        "path": "/bin/passwd",
+        "mode": "6555",
+        "uid": 0,
+        "gid": 3,
+        "size": 12068
+      },
+      {
+        "type": "f",
+        "path": "/bin/pr",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 10676
+      },
+      {
+        "type": "f",
+        "path": "/bin/sleep",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1962
+      },
+      {
+        "type": "f",
+        "path": "/bin/sort",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 12182
+      },
+      {
+        "type": "f",
+        "path": "/bin/stty",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 17366
+      },
+      {
+        "type": "f",
+        "path": "/bin/su",
+        "mode": "4555",
+        "uid": 0,
+        "gid": 3,
+        "size": 24916
+      },
+      {
+        "type": "f",
+        "path": "/bin/tail",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 13122
+      },
+      {
+        "type": "f",
+        "path": "/bin/tee",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2142
+      },
+      {
+        "type": "f",
+        "path": "/bin/time",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 15446
+      },
+      {
+        "type": "d",
+        "path": "/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/TIMEZONE",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 128
+      },
+      {
+        "type": "f",
+        "path": "/etc/bcheckrc",
+        "mode": "0744",
+        "uid": 0,
+        "gid": 3,
+        "size": 415
+      },
+      {
+        "type": "f",
+        "path": "/etc/brc",
+        "mode": "0744",
+        "uid": 0,
+        "gid": 3,
+        "size": 167
+      },
+      {
+        "type": "f",
+        "path": "/etc/bupsched",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 841
+      },
+      {
+        "type": "f",
+        "path": "/etc/bzapunix",
+        "mode": "0744",
+        "uid": 0,
+        "gid": 3,
+        "size": 399
+      },
+      {
+        "type": "f",
+        "path": "/etc/checklist",
+        "mode": "0664",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/etc/ckbupscd",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 9828
+      },
+      {
+        "type": "f",
+        "path": "/etc/clri",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2326
+      },
+      {
+        "type": "f",
+        "path": "/etc/coredirs",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 800
+      },
+      {
+        "type": "f",
+        "path": "/etc/disks",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3,
+        "size": 8080
+      },
+      {
+        "type": "f",
+        "path": "/etc/disketteparm",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 564
+      },
+      {
+        "type": "f",
+        "path": "/etc/fsck1b",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 28054
+      },
+      {
+        "type": "f",
+        "path": "/etc/fsstat",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2188
+      },
+      {
+        "type": "f",
+        "path": "/etc/fstyp",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 705
+      },
+      {
+        "type": "d",
+        "path": "/etc/fstyp.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/fstyp.d/s5fstyp",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2298
+      },
+      {
+        "type": "f",
+        "path": "/etc/gettydefs",
+        "mode": "0664",
+        "uid": 0,
+        "gid": 2,
+        "size": 2218
+      },
+      {
+        "type": "f",
+        "path": "/etc/ioctl.syscon",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 0,
+        "size": 43
+      },
+      {
+        "type": "d",
+        "path": "/etc/log",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/mknod",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 4472
+      },
+      {
+        "type": "f",
+        "path": "/etc/mnttab",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 2,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/etc/motd",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/etc/mountall",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1937
+      },
+      {
+        "type": "f",
+        "path": "/etc/profile",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 551
+      },
+      {
+        "type": "f",
+        "path": "/etc/prtconf",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 21338
+      },
+      {
+        "type": "f",
+        "path": "/etc/pump",
+        "mode": "0544",
+        "uid": 0,
+        "gid": 3,
+        "size": 8050
+      },
+      {
+        "type": "f",
+        "path": "/etc/rc0",
+        "mode": "0744",
+        "uid": 0,
+        "gid": 3,
+        "size": 846
+      },
+      {
+        "type": "f",
+        "path": "/etc/rc2",
+        "mode": "0744",
+        "uid": 0,
+        "gid": 3,
+        "size": 1084
+      },
+      {
+        "type": "f",
+        "path": "/etc/rc3",
+        "mode": "0744",
+        "uid": 0,
+        "gid": 3,
+        "size": 392
+      },
+      {
+        "type": "d",
+        "path": "/etc/rc.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/rc.d/setup",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 407
+      },
+      {
+        "type": "d",
+        "path": "/etc/init.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/ANNOUNCE",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 108
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/MOUNTFSYS",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 114
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/README",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1897
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/RMTMPFILES",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 542
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/autoconfig",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 602
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/cron",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 448
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/disks",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 192
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/firstcheck",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1026
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/sysetup",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 630
+      },
+      {
+        "type": "f",
+        "path": "/etc/init.d/uucp",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 178
+      },
+      {
+        "type": "d",
+        "path": "/etc/rc0.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc0.d/K00ANNOUNCE",
+        "target": "/etc/init.d/ANNOUNCE"
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc0.d/K70cron",
+        "target": "/etc/init.d/cron"
+      },
+      {
+        "type": "d",
+        "path": "/etc/rc2.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc2.d/S00firstcheck",
+        "target": "/etc/init.d/firstcheck"
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc2.d/S01MOUNTFSYS",
+        "target": "/etc/init.d/MOUNTFSYS"
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc2.d/S05RMTMPFILES",
+        "target": "/etc/init.d/RMTMPFILES"
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc2.d/S10disks",
+        "target": "/etc/init.d/disks"
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc2.d/S15autoconfig",
+        "target": "/etc/init.d/autoconfig"
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc2.d/S20sysetup",
+        "target": "/etc/init.d/sysetup"
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc2.d/S70uucp",
+        "target": "/etc/init.d/uucp"
+      },
+      {
+        "type": "l",
+        "path": "/etc/rc2.d/S75cron",
+        "target": "/etc/init.d/cron"
+      },
+      {
+        "type": "d",
+        "path": "/etc/rc3.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/etc/save.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/save.d/except",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 414
+      },
+      {
+        "type": "f",
+        "path": "/etc/savecpio",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 3431
+      },
+      {
+        "type": "f",
+        "path": "/etc/setclk",
+        "mode": "0550",
+        "uid": 2,
+        "gid": 2,
+        "size": 2888
+      },
+      {
+        "type": "f",
+        "path": "/etc/shutdown",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3,
+        "size": 2259
+      },
+      {
+        "type": "d",
+        "path": "/etc/shutdown.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/stdprofile",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 200
+      },
+      {
+        "type": "d",
+        "path": "/etc/tm",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/umountall",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 918
+      },
+      {
+        "type": "d",
+        "path": "/etc/vtoc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/wall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 12554
+      },
+      {
+        "type": "f",
+        "path": "/etc/wtmp",
+        "mode": "0664",
+        "uid": 4,
+        "gid": 4,
+        "size": 0
+      },
+      {
+        "type": "l",
+        "path": "/etc/devnm",
+        "target": "/bin/df"
+      },
+      {
+        "type": "d",
+        "path": "/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/lib/libp",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/lib/pump",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/lib/pump/ports",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 17818
+      },
+      {
+        "type": "d",
+        "path": "/shlib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/shlib/libnsl_s",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 2,
+        "size": 38920
+      },
+      {
+        "type": "d",
+        "path": "/mnt",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      }
+    ]
+  },
+  "EU3": {
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 10,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3.0/3",
+    "stime": 509294626,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/bin/cat",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5582
+      },
+      {
+        "type": "f",
+        "path": "/bin/chgrp",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6228
+      },
+      {
+        "type": "f",
+        "path": "/bin/chmod",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 12982
+      },
+      {
+        "type": "f",
+        "path": "/bin/chown",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6492
+      },
+      {
+        "type": "f",
+        "path": "/bin/date",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6566
+      },
+      {
+        "type": "f",
+        "path": "/bin/diff",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 7630
+      },
+      {
+        "type": "f",
+        "path": "/bin/ed",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 30660
+      },
+      {
+        "type": "f",
+        "path": "/bin/file",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 12002
+      },
+      {
+        "type": "f",
+        "path": "/bin/grep",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6562
+      },
+      {
+        "type": "f",
+        "path": "/bin/login",
+        "mode": "4555",
+        "uid": 0,
+        "gid": 2,
+        "size": 17670
+      },
+      {
+        "type": "f",
+        "path": "/bin/mail",
+        "mode": "2555",
+        "uid": 2,
+        "gid": 6,
+        "size": 40976
+      },
+      {
+        "type": "f",
+        "path": "/bin/ps",
+        "mode": "2555",
+        "uid": 2,
+        "gid": 3,
+        "size": 19896
+      },
+      {
+        "type": "f",
+        "path": "/bin/pwd",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 18202
+      },
+      {
+        "type": "f",
+        "path": "/bin/sed",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 16144
+      },
+      {
+        "type": "f",
+        "path": "/bin/setpgrp",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 22798
+      },
+      {
+        "type": "f",
+        "path": "/bin/touch",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 14406
+      },
+      {
+        "type": "f",
+        "path": "/bin/uname",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2576
+      },
+      {
+        "type": "f",
+        "path": "/bin/wc",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 2048
+      },
+      {
+        "type": "f",
+        "path": "/bin/who",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 14816
+      },
+      {
+        "type": "f",
+        "path": "/bin/write",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 9788
+      },
+      {
+        "type": "l",
+        "path": "/bin/red",
+        "target": "/bin/ed"
+      },
+      {
+        "type": "l",
+        "path": "/bin/rmail",
+        "target": "/bin/mail"
+      },
+      {
+        "type": "d",
+        "path": "/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/drvinstall",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 13348
+      },
+      {
+        "type": "f",
+        "path": "/etc/errdump",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5612
+      },
+      {
+        "type": "f",
+        "path": "/etc/getmajor",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 4534
+      },
+      {
+        "type": "f",
+        "path": "/etc/hdeadd",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 27952
+      },
+      {
+        "type": "f",
+        "path": "/etc/hdefix",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 33672
+      },
+      {
+        "type": "f",
+        "path": "/etc/hdelogger",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 25230
+      },
+      {
+        "type": "f",
+        "path": "/etc/magic",
+        "mode": "0444",
+        "uid": 2,
+        "gid": 2,
+        "size": 2908
+      },
+      {
+        "type": "f",
+        "path": "/etc/swap",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5528
+      },
+      {
+        "type": "d",
+        "path": "/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/usr/src",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      }
+    ]
+  },
+  "EU4": {
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 33,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3.0/4",
+    "stime": 509295059,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/dgn",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/dgn/SBD",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 70420
+      },
+      {
+        "type": "f",
+        "path": "/dgn/X.SBD",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 184
+      },
+      {
+        "type": "f",
+        "path": "/dgn/PORTS",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 9176
+      },
+      {
+        "type": "f",
+        "path": "/dgn/X.PORTS",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 54502
+      },
+      {
+        "type": "d",
+        "path": "/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/cron",
+        "mode": "0544",
+        "uid": 2,
+        "gid": 2,
+        "size": 26570
+      },
+      {
+        "type": "f",
+        "path": "/etc/editsa",
+        "mode": "0550",
+        "uid": 0,
+        "gid": 0,
+        "size": 3400
+      },
+      {
+        "type": "f",
+        "path": "/etc/edittbl",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 15042
+      },
+      {
+        "type": "f",
+        "path": "/etc/fltboot",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5544
+      },
+      {
+        "type": "f",
+        "path": "/etc/fmtflop",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 4798
+      },
+      {
+        "type": "f",
+        "path": "/etc/getty",
+        "mode": "0544",
+        "uid": 0,
+        "gid": 2,
+        "size": 13948
+      },
+      {
+        "type": "f",
+        "path": "/etc/killall",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5286
+      },
+      {
+        "type": "f",
+        "path": "/etc/led",
+        "mode": "0550",
+        "uid": 2,
+        "gid": 2,
+        "size": 1556
+      },
+      {
+        "type": "f",
+        "path": "/etc/labelit",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5526
+      },
+      {
+        "type": "f",
+        "path": "/etc/mount",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 58870
+      },
+      {
+        "type": "f",
+        "path": "/etc/newboot",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 6244
+      },
+      {
+        "type": "f",
+        "path": "/etc/ports",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5290
+      },
+      {
+        "type": "f",
+        "path": "/etc/setmnt",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 884
+      },
+      {
+        "type": "f",
+        "path": "/etc/umount",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 8932
+      },
+      {
+        "type": "d",
+        "path": "/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/cut",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 14244
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/egrep",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 22110
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/what",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 12008
+      },
+      {
+        "type": "d",
+        "path": "/usr/lbin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/mktable",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 302
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/ncpio",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 165
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/num",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 750
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/oldfile",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 629
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/restorefiles",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1360
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/rmjunk",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 756
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/samedev",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 787
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/selectdevice",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1537
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/spacewatch",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1792
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/optparttn",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 5333
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/1",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/1/1620",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 718
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/1/1640",
+        "target": "/usr/lib/.COREterm/1/1620"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/2",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/2/2621",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 938
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/2/2622",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1454
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/2/2623",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1455
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/2/2624",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1573
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/2/2626",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1535
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/2/2640",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 930
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/2/2640b",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 981
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/2/2645",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 970
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/2/2648",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1040
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2621-wl",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2621A",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2621a",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2622a",
+        "target": "/usr/lib/.COREterm/2/2622"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2623a",
+        "target": "/usr/lib/.COREterm/2/2623"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2624-4p",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2624a",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2624b",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2626A",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2626P",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2626a",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2626p",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2640a",
+        "target": "/usr/lib/.COREterm/2/2640"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2644a",
+        "target": "/usr/lib/.COREterm/2/2640b"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2648A",
+        "target": "/usr/lib/.COREterm/2/2648"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/2/2648a",
+        "target": "/usr/lib/.COREterm/2/2648"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/3",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/3/31",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 779
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/3/36",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 764
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/3/3a",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 692
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/4",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4012",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 700
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4013",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 698
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4014",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 694
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4015",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 700
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4023",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 719
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4024",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1053
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4112",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 750
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4115",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 984
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/42",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 754
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4410",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1522
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4415",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1668
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4418",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1065
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4424",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1063
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4424-2",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1028
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4425",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1588
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/4/4426",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1067
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/450",
+        "target": "/usr/lib/.COREterm/1/1620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/4025",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/4025cu",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/4027",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/4027cu",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/4112-nd",
+        "target": "/usr/lib/.COREterm/4/4112"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/4113",
+        "target": "/usr/lib/.COREterm/4/4112"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/4114",
+        "target": "/usr/lib/.COREterm/4/4112"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/4424-1",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/4/4424-3",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/5",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/5/513bct",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 998
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/5/5420_2",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1576
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/5/5620",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 979
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/5/5410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/5/5420",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/5/5418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/5/5425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/6",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/6/610bct",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1477
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/9",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/9/925",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 847
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/9/950",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 903
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/A",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/A/ATTPT505",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 956
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT4410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT5410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT4415",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT5420",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT4418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT5418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT4424",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT4424-2",
+        "target": "/usr/lib/.COREterm/4/4424-2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT4425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT5425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT4426",
+        "target": "/usr/lib/.COREterm/4/4426"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT513",
+        "target": "/usr/lib/.COREterm/5/513bct"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT5420_2",
+        "target": "/usr/lib/.COREterm/5/5420_2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT5620",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/A/ATT610BCT",
+        "target": "/usr/lib/.COREterm/6/610bct"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/a",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/a/adm3",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 646
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/adm31",
+        "target": "/usr/lib/.COREterm/3/31"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/adm36",
+        "target": "/usr/lib/.COREterm/3/36"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/adm3a",
+        "target": "/usr/lib/.COREterm/3/3a"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/adm42",
+        "target": "/usr/lib/.COREterm/4/42"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att4410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att5410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att4415",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att5420",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att4418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att5418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att4424",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att4424-2",
+        "target": "/usr/lib/.COREterm/4/4424-2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att4425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att5425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att4426",
+        "target": "/usr/lib/.COREterm/4/4426"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att513",
+        "target": "/usr/lib/.COREterm/5/513bct"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att5420_2",
+        "target": "/usr/lib/.COREterm/5/5420_2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att5620",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/att610bct",
+        "target": "/usr/lib/.COREterm/6/610bct"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/a/attpt505",
+        "target": "/usr/lib/.COREterm/A/ATTPT505"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/b",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/b/bantam",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 748
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/c",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/c/c100",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1092
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/c/c108",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1199
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/c/c100-4p",
+        "target": "/usr/lib/.COREterm/c/c100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/c/c104",
+        "target": "/usr/lib/.COREterm/c/c100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/c/concept",
+        "target": "/usr/lib/.COREterm/c/c100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/c/concept100",
+        "target": "/usr/lib/.COREterm/c/c100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/c/c108-8p",
+        "target": "/usr/lib/.COREterm/c/c108"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/c/concept108",
+        "target": "/usr/lib/.COREterm/c/c108"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/c/concept108-8p",
+        "target": "/usr/lib/.COREterm/c/c108"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/d",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/d/decwriter",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 678
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/d/dumb",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 625
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/d/dw1",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 648
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/d/dw3",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 777
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/d/dw4",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 674
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/d/diablo",
+        "target": "/usr/lib/.COREterm/1/1620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/d/dmd",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/d/dw",
+        "target": "/usr/lib/.COREterm/d/decwriter"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/d/dw2",
+        "target": "/usr/lib/.COREterm/d/decwriter"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/h/hp262x",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 825
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2621",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2621-wl",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2621A",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2621a",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2622",
+        "target": "/usr/lib/.COREterm/2/2622"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2622a",
+        "target": "/usr/lib/.COREterm/2/2622"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2623",
+        "target": "/usr/lib/.COREterm/2/2623"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2623a",
+        "target": "/usr/lib/.COREterm/2/2623"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2624",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2624a",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2624b",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2624b-4p",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2626",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2626a",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2626p",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2640a",
+        "target": "/usr/lib/.COREterm/2/2640"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2640b",
+        "target": "/usr/lib/.COREterm/2/2640b"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2644a",
+        "target": "/usr/lib/.COREterm/2/2640b"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2645",
+        "target": "/usr/lib/.COREterm/2/2645"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp45",
+        "target": "/usr/lib/.COREterm/2/2645"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2648",
+        "target": "/usr/lib/.COREterm/2/2648"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/h/hp2648a",
+        "target": "/usr/lib/.COREterm/2/2648"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/i",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/i/intext",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 895
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/i/intext2",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 970
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/i/intextii",
+        "target": "/usr/lib/.COREterm/i/intext2"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/l",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/l/lp",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 705
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/l/la120",
+        "target": "/usr/lib/.COREterm/d/dw3"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/l/lpr",
+        "target": "/usr/lib/.COREterm/l/lp"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/o",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/p",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/p/pt505",
+        "target": "/usr/lib/.COREterm/A/ATTPT505"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/p/pe550",
+        "target": "/usr/lib/.COREterm/b/bantam"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/p/pe6100",
+        "target": "/usr/lib/.COREterm/b/bantam"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/p/print",
+        "target": "/usr/lib/.COREterm/l/lp"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/p/printer",
+        "target": "/usr/lib/.COREterm/l/lp"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/p/printing",
+        "target": "/usr/lib/.COREterm/l/lp"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/r",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/r/regent100",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 777
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/r/regent20",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 723
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/r/regent200",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 866
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/r/regent25",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 732
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/r/regent40",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 815
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/r/regent60",
+        "target": "/usr/lib/.COREterm/r/regent200"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/t",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/t/teletec",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 679
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek",
+        "target": "/usr/lib/.COREterm/4/4012"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek4012",
+        "target": "/usr/lib/.COREterm/4/4012"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek4013",
+        "target": "/usr/lib/.COREterm/4/4013"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek4014",
+        "target": "/usr/lib/.COREterm/4/4014"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek4015",
+        "target": "/usr/lib/.COREterm/4/4015"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek4023",
+        "target": "/usr/lib/.COREterm/4/4023"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tex",
+        "target": "/usr/lib/.COREterm/4/4023"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek4024",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek4025",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek4027",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tek4112",
+        "target": "/usr/lib/.COREterm/4/4112"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tty5410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tty5420",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tty4424",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tty4424-2",
+        "target": "/usr/lib/.COREterm/4/4424-2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tty5425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tty4426",
+        "target": "/usr/lib/.COREterm/4/4426"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tty5620",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/ttydmd",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tvi925",
+        "target": "/usr/lib/.COREterm/9/925"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/televideo950",
+        "target": "/usr/lib/.COREterm/9/950"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/t/tvi950",
+        "target": "/usr/lib/.COREterm/9/950"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/.COREterm/v",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/v/viewpoint",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 785
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/v/vt100",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1195
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/.COREterm/v/vt52",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 705
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/.COREterm/v/vt100-am",
+        "target": "/usr/lib/.COREterm/v/vt100"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/1",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/1/1620",
+        "target": "/usr/lib/.COREterm/1/1620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/1/1640",
+        "target": "/usr/lib/.COREterm/1/1620"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/2",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2621",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2622",
+        "target": "/usr/lib/.COREterm/2/2622"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2623",
+        "target": "/usr/lib/.COREterm/2/2623"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2624",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2626",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2640",
+        "target": "/usr/lib/.COREterm/2/2640"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2640b",
+        "target": "/usr/lib/.COREterm/2/2640b"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2645",
+        "target": "/usr/lib/.COREterm/2/2645"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2648",
+        "target": "/usr/lib/.COREterm/2/2648"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2621-wl",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2621A",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2621a",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2622a",
+        "target": "/usr/lib/.COREterm/2/2622"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2623a",
+        "target": "/usr/lib/.COREterm/2/2623"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2624-4p",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2624a",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2624b",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2626A",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2626P",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2626a",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2626p",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2640a",
+        "target": "/usr/lib/.COREterm/2/2640"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2644a",
+        "target": "/usr/lib/.COREterm/2/2640b"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2648A",
+        "target": "/usr/lib/.COREterm/2/2648"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/2/2648a",
+        "target": "/usr/lib/.COREterm/2/2648"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/3",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/3/31",
+        "target": "/usr/lib/.COREterm/3/31"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/3/36",
+        "target": "/usr/lib/.COREterm/3/36"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/3/3a",
+        "target": "/usr/lib/.COREterm/3/3a"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/4",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4012",
+        "target": "/usr/lib/.COREterm/4/4012"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4013",
+        "target": "/usr/lib/.COREterm/4/4013"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4014",
+        "target": "/usr/lib/.COREterm/4/4014"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4015",
+        "target": "/usr/lib/.COREterm/4/4015"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4023",
+        "target": "/usr/lib/.COREterm/4/4023"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4024",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4112",
+        "target": "/usr/lib/.COREterm/4/4112"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4115",
+        "target": "/usr/lib/.COREterm/4/4115"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/42",
+        "target": "/usr/lib/.COREterm/4/42"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4415",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4424",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4424-2",
+        "target": "/usr/lib/.COREterm/4/4424-2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4426",
+        "target": "/usr/lib/.COREterm/4/4426"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/450",
+        "target": "/usr/lib/.COREterm/1/1620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4025",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4025cu",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4027",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4027cu",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4112-nd",
+        "target": "/usr/lib/.COREterm/4/4112"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4113",
+        "target": "/usr/lib/.COREterm/4/4112"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4114",
+        "target": "/usr/lib/.COREterm/4/4112"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4424-1",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/4/4424-3",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/5",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/5/513bct",
+        "target": "/usr/lib/.COREterm/5/513bct"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/5/5420_2",
+        "target": "/usr/lib/.COREterm/5/5420_2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/5/5620",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/5/5410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/5/5420",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/5/5418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/5/5425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/6",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/6/610bct",
+        "target": "/usr/lib/.COREterm/6/610bct"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/9",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/9/925",
+        "target": "/usr/lib/.COREterm/9/925"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/9/950",
+        "target": "/usr/lib/.COREterm/9/950"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/A",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATTPT505",
+        "target": "/usr/lib/.COREterm/A/ATTPT505"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT4410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT5410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT4415",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT5420",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT4418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT5418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT4424",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT4424-2",
+        "target": "/usr/lib/.COREterm/4/4424-2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT4425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT5425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT4426",
+        "target": "/usr/lib/.COREterm/4/4426"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT513",
+        "target": "/usr/lib/.COREterm/5/513bct"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT5420_2",
+        "target": "/usr/lib/.COREterm/5/5420_2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT5620",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/A/ATT610BCT",
+        "target": "/usr/lib/.COREterm/6/610bct"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/a",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/adm3",
+        "target": "/usr/lib/.COREterm/a/adm3"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/adm31",
+        "target": "/usr/lib/.COREterm/3/31"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/adm36",
+        "target": "/usr/lib/.COREterm/3/36"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/adm3a",
+        "target": "/usr/lib/.COREterm/3/3a"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/adm42",
+        "target": "/usr/lib/.COREterm/4/42"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att4410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att5410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att4415",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att5420",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att4418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att5418",
+        "target": "/usr/lib/.COREterm/4/4418"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att4424",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att4424-2",
+        "target": "/usr/lib/.COREterm/4/4424-2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att4425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att5425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att4426",
+        "target": "/usr/lib/.COREterm/4/4426"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att513",
+        "target": "/usr/lib/.COREterm/5/513bct"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att5420_2",
+        "target": "/usr/lib/.COREterm/5/5420_2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att5620",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/att610bct",
+        "target": "/usr/lib/.COREterm/6/610bct"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/a/attpt505",
+        "target": "/usr/lib/.COREterm/A/ATTPT505"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/b",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/b/bantam",
+        "target": "/usr/lib/.COREterm/b/bantam"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/c",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/c/c100",
+        "target": "/usr/lib/.COREterm/c/c100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/c/c108",
+        "target": "/usr/lib/.COREterm/c/c108"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/c/c100-4p",
+        "target": "/usr/lib/.COREterm/c/c100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/c/c104",
+        "target": "/usr/lib/.COREterm/c/c100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/c/concept",
+        "target": "/usr/lib/.COREterm/c/c100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/c/concept100",
+        "target": "/usr/lib/.COREterm/c/c100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/c/c108-8p",
+        "target": "/usr/lib/.COREterm/c/c108"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/c/concept108",
+        "target": "/usr/lib/.COREterm/c/c108"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/c/concept108-8p",
+        "target": "/usr/lib/.COREterm/c/c108"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/d",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/d/decwriter",
+        "target": "/usr/lib/.COREterm/d/decwriter"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/d/dumb",
+        "target": "/usr/lib/.COREterm/d/dumb"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/d/dw1",
+        "target": "/usr/lib/.COREterm/d/dw1"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/d/dw3",
+        "target": "/usr/lib/.COREterm/d/dw3"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/d/dw4",
+        "target": "/usr/lib/.COREterm/d/dw4"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/d/diablo",
+        "target": "/usr/lib/.COREterm/1/1620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/d/dmd",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/d/dw",
+        "target": "/usr/lib/.COREterm/d/decwriter"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/d/dw2",
+        "target": "/usr/lib/.COREterm/d/decwriter"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/h",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp262x",
+        "target": "/usr/lib/.COREterm/h/hp262x"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2621",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2621-wl",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2621A",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2621a",
+        "target": "/usr/lib/.COREterm/2/2621"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2622",
+        "target": "/usr/lib/.COREterm/2/2622"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2622a",
+        "target": "/usr/lib/.COREterm/2/2622"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2623",
+        "target": "/usr/lib/.COREterm/2/2623"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2623a",
+        "target": "/usr/lib/.COREterm/2/2623"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2624",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2624a",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2624b",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2624b-4p",
+        "target": "/usr/lib/.COREterm/2/2624"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2626",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2626a",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2626p",
+        "target": "/usr/lib/.COREterm/2/2626"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2640a",
+        "target": "/usr/lib/.COREterm/2/2640"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2640b",
+        "target": "/usr/lib/.COREterm/2/2640b"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2644a",
+        "target": "/usr/lib/.COREterm/2/2640b"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2645",
+        "target": "/usr/lib/.COREterm/2/2645"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp45",
+        "target": "/usr/lib/.COREterm/2/2645"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2648",
+        "target": "/usr/lib/.COREterm/2/2648"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/h/hp2648a",
+        "target": "/usr/lib/.COREterm/2/2648"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/i",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/i/intext",
+        "target": "/usr/lib/.COREterm/i/intext"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/i/intext2",
+        "target": "/usr/lib/.COREterm/i/intext2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/i/intextii",
+        "target": "/usr/lib/.COREterm/i/intext2"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/l",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/l/lp",
+        "target": "/usr/lib/.COREterm/l/lp"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/l/la120",
+        "target": "/usr/lib/.COREterm/d/dw3"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/l/lpr",
+        "target": "/usr/lib/.COREterm/l/lp"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/r",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/r/regent100",
+        "target": "/usr/lib/.COREterm/r/regent100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/r/regent20",
+        "target": "/usr/lib/.COREterm/r/regent20"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/r/regent200",
+        "target": "/usr/lib/.COREterm/r/regent200"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/r/regent25",
+        "target": "/usr/lib/.COREterm/r/regent25"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/r/regent40",
+        "target": "/usr/lib/.COREterm/r/regent40"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/r/regent60",
+        "target": "/usr/lib/.COREterm/r/regent200"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/t",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/teletec",
+        "target": "/usr/lib/.COREterm/t/teletec"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek",
+        "target": "/usr/lib/.COREterm/4/4012"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek4012",
+        "target": "/usr/lib/.COREterm/4/4012"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek4013",
+        "target": "/usr/lib/.COREterm/4/4013"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek4014",
+        "target": "/usr/lib/.COREterm/4/4014"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek4015",
+        "target": "/usr/lib/.COREterm/4/4015"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek4023",
+        "target": "/usr/lib/.COREterm/4/4023"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tex",
+        "target": "/usr/lib/.COREterm/4/4023"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek4024",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek4025",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek4027",
+        "target": "/usr/lib/.COREterm/4/4024"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tek4112",
+        "target": "/usr/lib/.COREterm/4/4112"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tty5410",
+        "target": "/usr/lib/.COREterm/4/4410"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tty5420",
+        "target": "/usr/lib/.COREterm/4/4415"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tty4424",
+        "target": "/usr/lib/.COREterm/4/4424"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tty4424-2",
+        "target": "/usr/lib/.COREterm/4/4424-2"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tty5425",
+        "target": "/usr/lib/.COREterm/4/4425"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tty4426",
+        "target": "/usr/lib/.COREterm/4/4426"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tty5620",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/ttydmd",
+        "target": "/usr/lib/.COREterm/5/5620"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tvi925",
+        "target": "/usr/lib/.COREterm/9/925"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/televideo950",
+        "target": "/usr/lib/.COREterm/9/950"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/t/tvi950",
+        "target": "/usr/lib/.COREterm/9/950"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/v",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/v/viewpoint",
+        "target": "/usr/lib/.COREterm/v/viewpoint"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/v/vt100",
+        "target": "/usr/lib/.COREterm/v/vt100"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/v/vt52",
+        "target": "/usr/lib/.COREterm/v/vt52"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/v/vt100-am",
+        "target": "/usr/lib/.COREterm/v/vt100"
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/o",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/terminfo/p",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/p/pt505",
+        "target": "/usr/lib/.COREterm/A/ATTPT505"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/p/pe550",
+        "target": "/usr/lib/.COREterm/b/bantam"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/p/pe6100",
+        "target": "/usr/lib/.COREterm/b/bantam"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/p/print",
+        "target": "/usr/lib/.COREterm/l/lp"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/p/printer",
+        "target": "/usr/lib/.COREterm/l/lp"
+      },
+      {
+        "type": "l",
+        "path": "/usr/lib/terminfo/p/printing",
+        "target": "/usr/lib/.COREterm/l/lp"
+      }
+    ]
+  },
+  "EU5": {
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 30,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3.0/5",
+    "stime": 509295226,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/usr",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/.profile",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1015
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 565
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diagnostics",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diagnostics/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 433
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diagnostics/diskrepair",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2673
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diagnostics/diskreport",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1789
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 426
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/checkfsys",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 338
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/checkfsys.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/checkfsys.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/cpdisk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 4451
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/cpdisk.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/cpdisk.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/erase",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1151
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/erase.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/erase.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/format",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1679
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/format.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/format.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/harddisk",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 309
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/display",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 868
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/display.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/display.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/makehdfsys",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 425
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/partitioning",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 3201
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/partitioning.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/partitioning.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/rmdisk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 3287
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/rmdisk.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/harddisk/rmdisk.d/disk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/makefsys",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 417
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/makefsys.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/makefsys.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/mountfsys",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 408
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/mountfsys.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/mountfsys.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/umountfsys",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 305
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/diskmgmt/umountfsys.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/diskmgmt/umountfsys.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/filemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 475
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/backup",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 3896
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/filemgmt/backup.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/backup.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/filemgmt/bupsched",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/bupsched/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 664
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/bupsched/schedcheck",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 417
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/bupsched/schedmsg",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 428
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/diskuse",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 771
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/fileage",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1617
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/filesize",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1800
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/restore",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 5059
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/filemgmt/restore.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/restore.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/store",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 6395
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/filemgmt/store.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/filemgmt/store.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/ttymgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/ttymgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 331
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/ttymgmt/mklineset",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2762
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/ttymgmt/modtty",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 5693
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/ttymgmt/lineset",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2609
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/machinemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/machinemgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 282
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/machinemgmt/autold",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1766
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/machinemgmt/firmware",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1801
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/machinemgmt/floppykey",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1779
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/machinemgmt/powerdown",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 352
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/machinemgmt/reboot",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1750
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/machinemgmt/whoson",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 403
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/packagemgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/packagemgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 321
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/softwaremgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 451
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/install",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 365
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/installpkg",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2402
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/softwaremgmt/installpkg.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/installpkg.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/listpkg",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 580
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/removepkg",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2191
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/softwaremgmt/removepkg.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/removepkg.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/runpkg",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2083
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/softwaremgmt/runpkg.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/runpkg.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/softwaremgmt/uninstall",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 369
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/syssetup",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/syssetup/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 429
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/syssetup/admpasswd",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2289
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/syssetup/datetime",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 6509
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/syssetup/nodename",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 910
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/syssetup/setup",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 360
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/syssetup/syspasswd",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1730
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/usermgmt",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 402
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/addgroup",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 3770
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/adduser",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 8841
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/delgroup",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1385
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/deluser",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2091
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/lsgroup",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 649
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/lsuser",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 561
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/modadduser",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 4721
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/usermgmt/modgroup",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/modgroup/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 310
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/modgroup/chgname",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2866
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/menu/usermgmt/moduser",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/moduser/DESC",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 256
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/moduser/chgloginid",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 2093
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/moduser/chgpasswd",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1599
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/menu/usermgmt/moduser/chgshell",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1823
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/bupsched",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 12340
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/checkfsys",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 3229
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/checkfsys.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/checkfsys.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/makefsys",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 4876
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/makefsys.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/makefsys.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/mountfsys",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2980
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/mountfsys.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/mountfsys.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/powerdown",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1790
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/profile.dot",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 1015
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/setup",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2995
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/sysadm",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2082
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/umountfsys",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1361
+      },
+      {
+        "type": "d",
+        "path": "/usr/admin/umountfsys.d",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/umountfsys.d/diskette",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/gettyvalues",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 3382
+      },
+      {
+        "type": "f",
+        "path": "/usr/admin/unixadmin",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1324
+      },
+      {
+        "type": "d",
+        "path": "/usr/bin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/checkfsys",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1323
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/fgrep",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 15202
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/getopt",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1716
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/id",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 7124
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/mailx",
+        "mode": "2555",
+        "uid": 2,
+        "gid": 6,
+        "size": 89054
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/makefsys",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1323
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/mountfsys",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1323
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/news",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 9538
+      },
+      {
+        "type": "l",
+        "path": "/usr/bin/powerdown",
+        "target": "/usr/admin/unixadmin"
+      },
+      {
+        "type": "l",
+        "path": "/usr/bin/setup",
+        "target": "/usr/admin/unixadmin"
+      },
+      {
+        "type": "l",
+        "path": "/usr/bin/sysadm",
+        "target": "/usr/admin/unixadmin"
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/tr",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 4746
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/umountfsys",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1323
+      },
+      {
+        "type": "f",
+        "path": "/usr/bin/xargs",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 17186
+      },
+      {
+        "type": "d",
+        "path": "/usr/lbin",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/admerr",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 385
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/agefile",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2341
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/checklist",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 6672
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/checkre",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 12274
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/checkyn",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 4994
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/chkyn",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 10728
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/devinfo",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 2452
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/disklabel",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 4361
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/diskumount",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 753
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/drivename",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 154
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/fdate",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 4632
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/filecheck",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1077
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/getedt",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 5240
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/labelfsname",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 378
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/largest",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 438
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/lightenfs",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 1773
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/mkmenus",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 17650
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/selpattern",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 206
+      },
+      {
+        "type": "f",
+        "path": "/usr/lbin/spclsize",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 3,
+        "size": 6300
+      },
+      {
+        "type": "d",
+        "path": "/usr/mail",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 6
+      },
+      {
+        "type": "d",
+        "path": "/usr/mail/:saved",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 6
+      },
+      {
+        "type": "d",
+        "path": "/usr/news",
+        "mode": "0777",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/preserve",
+        "mode": "0777",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/pub",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/tmp",
+        "mode": "0777",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/usr/adm",
+        "mode": "0775",
+        "uid": 4,
+        "gid": 4
+      },
+      {
+        "type": "d",
+        "path": "/usr/adm/passwd",
+        "mode": "0775",
+        "uid": 4,
+        "gid": 4
+      },
+      {
+        "type": "d",
+        "path": "/usr/adm/sa",
+        "mode": "0775",
+        "uid": 4,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/usr/3bnet",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/config",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/cron",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/cron/at.allow",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 18
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/cron/cron.allow",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 18
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/cron/queuedefs",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 17
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/cron/.proto",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 58
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/diffh",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 4178
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/font",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/getoptcvt",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1875
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/lex",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/macros",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/mailx",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/mailx/mailx.help",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 943
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/mailx/mailx.help.~",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1042
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/mailx/rmmail",
+        "mode": "2755",
+        "uid": 2,
+        "gid": 6,
+        "size": 1992
+      },
+      {
+        "type": "f",
+        "path": "/usr/lib/mv_dir",
+        "mode": "4555",
+        "uid": 0,
+        "gid": 3,
+        "size": 13460
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/sa",
+        "mode": "0775",
+        "uid": 4,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/tabset",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/term",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/tmac",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/lib/trouble",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/options",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/usr/spool",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/usr/spool/cron",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/usr/spool/cron/atjobs",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/usr/spool/cron/crontabs",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/usr/spool/cron/crontabs/adm",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 206
+      },
+      {
+        "type": "f",
+        "path": "/usr/spool/cron/crontabs/root",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 145
+      },
+      {
+        "type": "f",
+        "path": "/usr/spool/cron/crontabs/sys",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 325
+      },
+      {
+        "type": "f",
+        "path": "/usr/spool/cron/crontabs/sysadm",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 801
+      }
+    ]
+  },
+  "EU6": {
+    "fs_off": 0,
+    "bsize": 512,
+    "isize": 14,
+    "fsize": 1422,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "3.0/6",
+    "stime": 516571030,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/boot",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/boot/KERNEL",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 259949
+      },
+      {
+        "type": "f",
+        "path": "/boot/HDELOG",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 8256
+      },
+      {
+        "type": "f",
+        "path": "/boot/IDISK",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 30803
+      },
+      {
+        "type": "f",
+        "path": "/boot/IUART",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 9648
+      },
+      {
+        "type": "f",
+        "path": "/boot/MEM",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1702
+      },
+      {
+        "type": "f",
+        "path": "/boot/PORTS",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 20708
+      },
+      {
+        "type": "f",
+        "path": "/boot/STUBS",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1034
+      },
+      {
+        "type": "f",
+        "path": "/boot/GENTTY",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 2172
+      },
+      {
+        "type": "f",
+        "path": "/boot/MAU",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 5908
+      },
+      {
+        "type": "f",
+        "path": "/boot/DISP",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1137
+      },
+      {
+        "type": "f",
+        "path": "/boot/S5",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 31114
+      },
+      {
+        "type": "d",
+        "path": "/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/ckauto",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 1466
+      },
+      {
+        "type": "f",
+        "path": "/etc/mkboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 50064
+      },
+      {
+        "type": "f",
+        "path": "/etc/mkunix",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 38888
+      },
+      {
+        "type": "d",
+        "path": "/etc/master.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/README",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 2385
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/hdelog",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 257
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/iuart",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 192
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/idisk",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 240
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/kernel",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 5236
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/mem",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 149
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/ports",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 478
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/stubs",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 1518
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/gentty",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 155
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/mau",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 276
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/disp",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 241
+      },
+      {
+        "type": "f",
+        "path": "/etc/master.d/s5",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 0,
+        "size": 283
+      },
+      {
+        "type": "d",
+        "path": "/inst",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/inst/final",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/dgmon",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 19480
+      },
+      {
+        "type": "d",
+        "path": "/inst/final/etc",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/etc/inittab",
+        "mode": "0664",
+        "uid": 2,
+        "gid": 2,
+        "size": 1206
+      },
+      {
+        "type": "d",
+        "path": "/inst/final/etc/rc.d",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/etc/rc.d/00_restore",
+        "mode": "0444",
+        "uid": 0,
+        "gid": 3,
+        "size": 119
+      },
+      {
+        "type": "f",
+        "path": "/inst/final/etc/system",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 3,
+        "size": 871
+      },
+      {
+        "type": "d",
+        "path": "/lib",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/lib/lboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 52130
+      },
+      {
+        "type": "f",
+        "path": "/lib/mboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 718
+      },
+      {
+        "type": "f",
+        "path": "/lib/olboot",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 6208
+      }
+    ]
+  }
+}

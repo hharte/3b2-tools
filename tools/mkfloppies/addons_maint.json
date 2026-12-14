@@ -1,0 +1,245 @@
+{
+  "3b2_maintenance_utilities_4_0": {
+    "image": "3B2_Maintenance_Utilities_4-0.img",
+    "fs_off": 9216,
+    "bsize": 1024,
+    "isize": 12,
+    "fsize": 702,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "3b2mu",
+    "fpack": "091389",
+    "stime": 74386,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/dgn",
+        "mode": "0775",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "f",
+        "path": "/dgn/SCSI",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 6196
+      },
+      {
+        "type": "f",
+        "path": "/dgn/X.SCSI",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 146320
+      },
+      {
+        "type": "f",
+        "path": "/dgn/edt_data",
+        "mode": "0400",
+        "uid": 0,
+        "gid": 1,
+        "size": 2040
+      },
+      {
+        "type": "f",
+        "path": "/dgn/.edt_swapp",
+        "mode": "0400",
+        "uid": 0,
+        "gid": 1,
+        "size": 0
+      },
+      {
+        "type": "f",
+        "path": "/dgn/SBD",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 70420
+      },
+      {
+        "type": "f",
+        "path": "/dgn/X.SBD",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 184
+      },
+      {
+        "type": "f",
+        "path": "/dgmon",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 0,
+        "size": 19560
+      },
+      {
+        "type": "f",
+        "path": "/filledt",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 0,
+        "size": 17032
+      },
+      {
+        "type": "f",
+        "path": "/.1000filledt",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 19120
+      },
+      {
+        "type": "f",
+        "path": "/idtools",
+        "mode": "0777",
+        "uid": 0,
+        "gid": 1,
+        "size": 51436
+      },
+      {
+        "type": "f",
+        "path": "/.1000dgmon",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 24824
+      },
+      {
+        "type": "d",
+        "path": "/misc",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "f",
+        "path": "/misc/README",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 1,
+        "size": 330
+      },
+      {
+        "type": "f",
+        "path": "/misc/prtmem",
+        "mode": "0777",
+        "uid": 5,
+        "gid": 1,
+        "size": 11120
+      },
+      {
+        "type": "d",
+        "path": "/.1k",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "f",
+        "path": "/.1k/MAU",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 1,
+        "size": 9928
+      },
+      {
+        "type": "f",
+        "path": "/.1k/X.MAU",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 1,
+        "size": 184
+      },
+      {
+        "type": "f",
+        "path": "/.1k/SBD",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 78244
+      },
+      {
+        "type": "f",
+        "path": "/.1k/X.SBD",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 184
+      },
+      {
+        "type": "l",
+        "path": "/.1k/SCSI",
+        "target": "/dgn/SCSI"
+      },
+      {
+        "type": "l",
+        "path": "/.1k/X.SCSI",
+        "target": "/dgn/X.SCSI"
+      },
+      {
+        "type": "f",
+        "path": "/.1k/VCACHE",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 1,
+        "size": 6604
+      },
+      {
+        "type": "f",
+        "path": "/.1k/X.VCACHE",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 1,
+        "size": 184
+      },
+      {
+        "type": "f",
+        "path": "/.1k/X.XBI",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 1,
+        "size": 104996
+      },
+      {
+        "type": "f",
+        "path": "/.1k/XBI",
+        "mode": "0555",
+        "uid": 0,
+        "gid": 1,
+        "size": 18600
+      },
+      {
+        "type": "l",
+        "path": "/.1k/edt_data",
+        "target": "/dgn/edt_data"
+      },
+      {
+        "type": "l",
+        "path": "/.1k/.edt_swapp",
+        "target": "/dgn/.edt_swapp"
+      },
+      {
+        "type": "f",
+        "path": "/.1k/MPB",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 73112
+      },
+      {
+        "type": "f",
+        "path": "/.1k/X.MPB",
+        "mode": "0500",
+        "uid": 0,
+        "gid": 1,
+        "size": 180
+      }
+    ]
+  }
+}

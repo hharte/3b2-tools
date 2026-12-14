@@ -1,0 +1,2230 @@
+{
+  "writers_workbench_1": {
+    "image": "Writers_Workbench_1.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 15,
+    "fsize": 711,
+    "dinfo": [
+      1,
+      18,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "instal",
+    "stime": 492902487,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/lost+found",
+        "mode": "0777",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0751",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 7102
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/packagename",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 69
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 5680
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1498
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0751",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0751",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0751",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/wwb",
+        "mode": "0751",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/wwb/spelltell",
+        "mode": "0751",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_a",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 16658
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_b",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 13095
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_c",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 25007
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 13106
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_e",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 10773
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_f",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 8342
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_g",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7309
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_h",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 8866
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_i",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 12361
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_j",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2268
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_k",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2206
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_l",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7082
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_m",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 12990
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_n",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4503
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_o",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4848
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_p",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 18795
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_q",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1192
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_r",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 10476
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_s",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 24027
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 11468
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_u",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2307
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_v",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3574
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_w",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5499
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_x",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 80
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_y",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 736
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/dic_z",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 363
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/spelltell/spelltell",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 12780
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/wwb/reroff",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/reroff/reroff",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 60544
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/wwb/prosedoc",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/abst1.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 380
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/abst2.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 513
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/cmpd.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 275
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/cmpd2.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 304
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/cmpd3.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 238
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/cmpd4.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 331
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/contin1.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 747
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/contin2.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 570
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/educ.stand",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 250
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/exp.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 679
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/fur.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 658
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/murky1.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1253
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/murky2.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4196
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/murky3.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 561
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/neg1.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1166
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/neg2.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 206
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/nom.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 821
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/pass.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 949
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/poptt.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1155
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/popttm.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1156
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/rd.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 629
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/simp1.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 405
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/simp2.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1117
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/switchr.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 213
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/tech.stand",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 256
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/tmark.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1181
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/type.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1142
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/type2.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1117
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/var.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 273
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/var2.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 497
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/var3.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 241
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/var4.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 438
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/var5.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 610
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prosedoc/verb.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 512
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/style1",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 79460
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/style2",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 50360
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/style3",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 41564
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/readme",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 1
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/readme/wwb",
+        "mode": "0644",
+        "uid": 0,
+        "gid": 1,
+        "size": 1762
+      }
+    ]
+  },
+  "writers_workbench_2": {
+    "image": "Writers_Workbench_2.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      7,
+      400,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "wwb2",
+    "stime": 492889026,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 570
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 5680
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1498
+      },
+      {
+        "type": "f",
+        "path": "/install/packagename",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 69
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/wwb",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/captolower",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 14564
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/captr",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3760
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/continge",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 32852
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/deroff",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 37312
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/dictadd",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 13868
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/dictfgrep",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 15316
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/diction",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 17100
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/double",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 16048
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/findbe",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 14912
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/findcap",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 11300
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/findsw",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 10972
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/gram",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 17680
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/mkstand",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 33996
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/murky",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 35236
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/neg",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 14584
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/org",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 36296
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/partsline",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 15288
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/prose",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 49600
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/punct",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 12312
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/standlkup",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1421
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/syl",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 15600
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/wdgrep",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 15460
+      },
+      {
+        "type": "d",
+        "path": "/lost+found",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      }
+    ]
+  },
+  "writers_workbench_3": {
+    "image": "Writers_Workbench_3.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      7,
+      400,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "wwb3",
+    "stime": 492888903,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 570
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 5680
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1498
+      },
+      {
+        "type": "f",
+        "path": "/install/packagename",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 69
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/wwb",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/abst.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2667
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/wwb/aiddoc",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.abst",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3220
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.acro",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4373
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.all.ind1",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1261
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.all.ind2",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1556
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.all.ind3",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1598
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.all.ind4",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1291
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.conscap",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4597
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.consist",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4628
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.conspell",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3139
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.continge",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4849
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.continrls",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1982
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.dictadd",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4238
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.diction",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5206
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.diversity",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3652
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.double",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2505
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.findbe",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4218
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.gram",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1927
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.1",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2993
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.10",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 996
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.11",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1296
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.12",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1250
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.13",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1625
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.14",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1079
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.15",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 976
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.16",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 427
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.2",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1212
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.3",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 929
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.4",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 955
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.5",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1320
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.6",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 977
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.7",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1066
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.8",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1258
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.iframe.9",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1087
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.match",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3062
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.mkstand",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6469
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.morestyle",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4933
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.murky",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6141
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.neg",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3419
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.org",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4924
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.parts",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5577
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.proofr",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3837
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.proofvi",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4869
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.prose",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7119
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.prosestnd",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3199
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.punct",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3270
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.punctrls",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1675
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.reroff",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5096
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.sexist",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4976
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.spelladd",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3566
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.spelltell",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2817
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.spellwwb",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4299
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.splitrls",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1709
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.style",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5766
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.switchr",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4463
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.syl",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2463
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.tmark",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4313
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.tmarkrls",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1341
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.topic",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4378
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.worduse",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3125
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.wwb",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 6204
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/aiddoc/wa.wwbhelp",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 3203
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/dictsugg.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 16947
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/dictwords.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 8866
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/diversity.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1440
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/neg.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 9018
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/other.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 15
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/sexsugg.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 7053
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/sexwords.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 2648
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/tmrksugg.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 4208
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/tmrkwords1.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 10015
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/tmrkwords2.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 5730
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/unless.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 87
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/wduseindex.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 19884
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/wdusesugg.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 95936
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/wdusewords.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 12592
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/wwbaid",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 27064
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/wwbhelp.d",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 11545
+      },
+      {
+        "type": "d",
+        "path": "/lost+found",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      }
+    ]
+  },
+  "writers_workbench_4": {
+    "image": "Writers_Workbench_4.img",
+    "fs_off": 0,
+    "bsize": 1024,
+    "isize": 14,
+    "fsize": 711,
+    "dinfo": [
+      7,
+      400,
+      0,
+      0
+    ],
+    "fname": "instal",
+    "fpack": "wwb4",
+    "stime": 492888527,
+    "entries": [
+      {
+        "type": "d",
+        "path": "/install",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/install/INSTALL",
+        "mode": "0777",
+        "uid": 2,
+        "gid": 2,
+        "size": 570
+      },
+      {
+        "type": "f",
+        "path": "/install/ORDER",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 2
+      },
+      {
+        "type": "f",
+        "path": "/install/Rlist",
+        "mode": "0775",
+        "uid": 2,
+        "gid": 2,
+        "size": 5680
+      },
+      {
+        "type": "f",
+        "path": "/install/UNINSTALL",
+        "mode": "0555",
+        "uid": 2,
+        "gid": 2,
+        "size": 1498
+      },
+      {
+        "type": "f",
+        "path": "/install/packagename",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 69
+      },
+      {
+        "type": "d",
+        "path": "/new",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 0
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/bin",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/abst",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3663
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/acro",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3708
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/conscap",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3923
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/consist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 10351
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/conspell",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3022
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/continge",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4489
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/continrls",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4691
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/dictadd",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5974
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/diction",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2969
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/diversity",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5561
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/double",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1219
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/findbe",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3313
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/gram",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1261
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/match",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2010
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/mkstand",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4965
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/morestyle",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4193
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/murky",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 7627
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/neg",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4165
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/org",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3660
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/parts",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3617
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/punctrules",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2704
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/proofr",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5634
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/proofvi",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 8860
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/prose",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5598
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/prosestand",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2057
+      },
+      {
+        "type": "l",
+        "path": "/new/usr/bin/prosestnd",
+        "target": "/new/usr/bin/prosestand"
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/punct",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2784
+      },
+      {
+        "type": "l",
+        "path": "/new/usr/bin/punctrls",
+        "target": "/new/usr/bin/punctrules"
+      },
+      {
+        "type": "l",
+        "path": "/new/usr/bin/proofer",
+        "target": "/new/usr/bin/proofr"
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/reroff",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1741
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/sexist",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2447
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/spelladd",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1701
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/spelltell",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2178
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/spellwwb",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5090
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/splitrls",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1990
+      },
+      {
+        "type": "l",
+        "path": "/new/usr/bin/splitrules",
+        "target": "/new/usr/bin/splitrls"
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/style",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 6781
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/switchr",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5296
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/syl",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1612
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/tmark",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 4228
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/tmarkrls",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2483
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/topic",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 3297
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/worduse",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2322
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/wwb",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 10884
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/wwbaid",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1751
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/wwbhelp",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 2031
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/bin/wwbinfo",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 5060
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/wwb",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/col",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 14676
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/gopher",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1896
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/lib/wwb/proofvi",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/proofvi/proofvi",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 129800
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/proofvi/punct.errs",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1465
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/proofvi/pvi.help.t",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 1982
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/proofvi/pvi.subshell",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 1215
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/proofvi/spellref",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 14076
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/proofvi/stat",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 10984
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/lib/wwb/punlx",
+        "mode": "0755",
+        "uid": 2,
+        "gid": 2,
+        "size": 65072
+      },
+      {
+        "type": "d",
+        "path": "/new/usr/options",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      },
+      {
+        "type": "f",
+        "path": "/new/usr/options/wwb.name",
+        "mode": "0644",
+        "uid": 2,
+        "gid": 2,
+        "size": 69
+      },
+      {
+        "type": "d",
+        "path": "/lost+found",
+        "mode": "0755",
+        "uid": 0,
+        "gid": 3
+      }
+    ]
+  }
+}
